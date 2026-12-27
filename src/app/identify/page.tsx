@@ -87,6 +87,7 @@ export default function IdentifyPage() {
   const [imageDataUrl, setImageDataUrl] = useState<string | null>(null);
   const [photoUploadedAt, setPhotoUploadedAt] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [externalLoading, setExternalLoading] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<IdentifyResponse | null>(null);
@@ -171,6 +172,41 @@ export default function IdentifyPage() {
     }
   }
 
+  async function buscarExterno() {
+    if (!imageDataUrl) return;
+    setExternalLoading(true);
+    setError(null);
+    try {
+      setStatus('Consultando proveedor externo...');
+      const res = await fetch('/api/identify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ imageBase64: imageDataUrl, organ: 'flor' }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data?.error || 'Error en proveedor externo');
+      const ext = data as IdentifyResponse;
+      setResult((prev) => {
+        const base = prev?.candidates || [];
+        const seen = new Set(base.map((c) => (c.scientificName || '').toLowerCase()));
+        const merged = [...base];
+        for (const c of ext.candidates || []) {
+          const key = (c.scientificName || '').toLowerCase();
+          if (!key || !seen.has(key)) { merged.push(c); if (key) seen.add(key); }
+        }
+        const warnings = [...(prev?.warnings || []), ...(ext.warnings || []), `Búsqueda externa manual: proveedor ${ext.provider}.`];
+        return { provider: `local+${ext.provider}`, candidates: merged.slice(0, 8), warnings, usedMock: ext.usedMock };
+      });
+      setUsedExternal(true);
+      setStatus(null);
+    } catch (e: any) {
+      setError(e?.message || 'No se pudo consultar el proveedor externo.');
+      setStatus(null);
+    } finally {
+      setExternalLoading(false);
+    }
+  }
+
   const top = result?.candidates?.[0];
 
   return (
@@ -250,6 +286,22 @@ export default function IdentifyPage() {
           ) : result && !loading ? (
             <div className="card p-6 text-sm text-forest-700 dark:text-forest-200">No se encontraron candidatos. Prueba con otra foto o usa la <Link href="/guide" className="underline">guía rápida</Link>.</div>
           ) : null}
+
+          {result && (
+            <div className="card p-4 space-y-3">
+              <p className="text-sm font-semibold text-forest-900 dark:text-forest-50">¿Ninguna coincide?</p>
+              <p className="text-xs text-forest-700 dark:text-forest-200">Puedes consultar el proveedor externo configurado o buscar manualmente en otras plataformas.</p>
+              <button onClick={buscarExterno} disabled={externalLoading || !imageDataUrl} className="btn-secondary w-full">
+                {externalLoading ? 'Consultando externo…' : 'Buscar con proveedor externo (PlantNet/iNaturalist)'}
+              </button>
+              <div className="flex flex-wrap gap-2">
+                <a href="https://identify.plantnet.org/es" target="_blank" rel="noreferrer" className="btn-secondary !px-3 !py-2 text-sm">Abrir Pl@ntNet ↗</a>
+                <a href="https://www.inaturalist.org/observations/identify" target="_blank" rel="noreferrer" className="btn-secondary !px-3 !py-2 text-sm">Abrir iNaturalist ↗</a>
+                <a href="https://www.google.com/search?tbm=isch&q=flor+Quind%C3%ADo+Colombia" target="_blank" rel="noreferrer" className="btn-secondary !px-3 !py-2 text-sm">Buscar en Google ↗</a>
+              </div>
+              <p className="text-[11px] text-forest-600 dark:text-forest-300">Nota: si no configuraste API key, el proveedor externo usará modo demo. Los enlaces externos te permiten comparar manualmente con tu foto.</p>
+            </div>
+          )}
 
           {top && (
             <div className="card p-4">
