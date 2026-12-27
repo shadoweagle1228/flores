@@ -180,9 +180,18 @@ export default function IdentifyPage() {
       <div className="grid gap-6 lg:grid-cols-[1fr_1.2fr]">
         <div className="card p-5 space-y-4">
           <div>
-            <label className="label" htmlFor="photo">Foto de la flor</label>
-            <input id="photo" type="file" accept="image/*" capture="environment" className="block w-full text-sm text-forest-700 file:mr-3 file:rounded-lg file:border-0 file:bg-forest-100 file:px-4 file:py-2 file:font-semibold file:text-forest-800 hover:file:bg-forest-200 dark:text-forest-200 dark:file:bg-forest-900 dark:file:text-forest-100" onChange={(e) => onFileChange(e.target.files?.[0])} />
-            <p className="mt-1 text-xs text-forest-600 dark:text-forest-300">Enfoca la flor (pétalos) con buena luz. Solo flores (flora colombiana).</p>
+            <p className="label">Foto de la flor</p>
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <label className="btn-secondary cursor-pointer !py-3 text-sm">
+                📷 Tomar foto
+                <input type="file" accept="image/*" capture="environment" className="hidden" onChange={(e) => onFileChange(e.target.files?.[0])} />
+              </label>
+              <label className="btn-secondary cursor-pointer !py-3 text-sm">
+                🖼️ Elegir de galería
+                <input type="file" accept="image/*" className="hidden" onChange={(e) => onFileChange(e.target.files?.[0])} />
+              </label>
+            </div>
+            <p className="mt-2 text-xs text-forest-600 dark:text-forest-300">Puedes usar la cámara o seleccionar una imagen guardada. Enfoca la flor con buena luz.</p>
           </div>
 
           {imageDataUrl && (
