@@ -145,7 +145,7 @@ export default function GuidePage() {
                   <div className="flex gap-4">
                     <div className="h-20 w-20 flex-shrink-0 overflow-hidden rounded-xl bg-forest-100 dark:bg-forest-900">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={m.plant.imageUrl} alt={m.plant.commonNames[0]} className="h-full w-full object-cover" loading="lazy" />
+                      <img src={m.plant.imageUrl} alt={m.plant.commonNames[0]} className="h-full w-full object-cover" loading="lazy" onError={(e:any)=>{e.currentTarget.onerror=null;e.currentTarget.src="/icons/icon-512.svg";}} />
                     </div>
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-2">

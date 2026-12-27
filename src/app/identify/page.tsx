@@ -47,7 +47,7 @@ function CandidateCard({ c, rank }: { c: IdentificationCandidate; rank: number }
       <div className="flex gap-4">
         <div className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-xl bg-forest-100 dark:bg-forest-900">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={c.images?.[0]?.url || plant?.imageUrl || '/icons/icon-192.svg'} alt={c.commonName || c.scientificName} className="h-full w-full object-cover" />
+          <img src={c.images?.[0]?.url || plant?.imageUrl || '/icons/icon-192.svg'} alt={c.commonName || c.scientificName} className="h-full w-full object-cover" onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = '/icons/icon-512.svg'; }} />
         </div>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
@@ -66,7 +66,7 @@ function CandidateCard({ c, rank }: { c: IdentificationCandidate; rank: number }
             <div key={i} className="w-20 flex-shrink-0">
               <div className="h-20 overflow-hidden rounded-lg bg-forest-100 dark:bg-forest-900">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img.url} alt={img.organ || 'flor'} className="h-full w-full object-cover" />
+                <img src={img.url} alt={img.organ || 'flor'} className="h-full w-full object-cover" onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = '/icons/icon-512.svg'; }} />
               </div>
               <p className="mt-1 truncate text-[10px] text-forest-600 dark:text-forest-300">{img.organ || 'flor'}</p>
             </div>

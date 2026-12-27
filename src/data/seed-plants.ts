@@ -10,7 +10,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Flor grande y fragante', 'Labelo vistoso con centro amarillo', 'Epífita en árboles'],
     similarSpeciesSlugs: ['cattleya-schroederae', 'odontoglossum-luteopurpureum'],
     description: 'Flor nacional de Colombia. Orquídea epífita de bosques húmedos andinos, muy apreciada por su tamaño y fragancia.',
-    usesNotes: 'Ornamental; comercio regulado (CITES).', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Cattleya_trianae.jpg/960px-Cattleya_trianae.jpg',
+    usesNotes: 'Ornamental; comercio regulado (CITES).', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cattleya_trianae.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Cattleya_trianae', gbifKey: 2800938
   },
   {
@@ -21,7 +21,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Pétalos rosados suaves', 'Labelo rizado con amarillo', 'Florece cerca de Semana Santa'],
     similarSpeciesSlugs: ['orquidea-cattleya-trianae', 'masdevallia-coccinea'],
     description: 'Orquídea endémica de la Cordillera Oriental. Sus flores perfumadas aparecen en temporada de Pascua.',
-    usesNotes: 'Ornamental; comercio regulado.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Cattleya_schroederae_-_Flickr_-_Edwin_Montes.jpg/960px-Cattleya_schroederae_-_Flickr_-_Edwin_Montes.jpg',
+    usesNotes: 'Ornamental; comercio regulado.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cattleya_schroederae_-_Flickr_-_Edwin_Montes.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Cattleya_schroederae', gbifKey: 2800975
   },
   {
@@ -32,7 +32,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Brácteas rojas colgantes en forma de pico', 'Inflorescencia péndula', 'Atrae colibríes'],
     similarSpeciesSlugs: ['heliconia-orthotricha', 'brownea-grandiceps'],
     description: 'Planta tropical de zonas húmedas con brácteas colgantes muy vistosas. Sus flores atraen colibríes.',
-    usesNotes: 'Ornamental en floristería tropical.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Heliconia_rostrata1.jpg/960px-Heliconia_rostrata1.jpg',
+    usesNotes: 'Ornamental en floristería tropical.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Heliconia_rostrata1.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Heliconia_rostrata', gbifKey: 2760961
   },
   {
@@ -43,7 +43,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Brácteas erectas rojas con borde verde', 'Inflorescencia vertical', 'Hojas tipo platanillo'],
     similarSpeciesSlugs: ['heliconia', 'costus-lasius'],
     description: 'Heliconia de inflorescencia erecta, común en zonas húmedas tropicales de Colombia.',
-    usesNotes: 'Ornamental.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Heliconia_orthotricha_%28inflorescense%29.jpg/960px-Heliconia_orthotricha_%28inflorescense%29.jpg',
+    usesNotes: 'Ornamental.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Heliconia_orthotricha_(inflorescense).jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Heliconia_orthotricha', gbifKey: 2760712
   },
   {
@@ -56,7 +56,7 @@ export const seedPlants: Plant[] = [
     description: 'Arbusto andino de flores péndulas en forma de trompeta. Muy llamativo en jardines de clima frío.',
     usesNotes: 'Ornamental.',
     toxicOrMedicinalWarning: '⚠️ ALTAMENTE TÓXICA. Contiene alcaloides tropánicos. Puede causar delirio, taquicardia, coma y muerte. No ingerir ni preparar remedios caseros.',
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Brugmansia_arborea_%281%29.jpg/960px-Brugmansia_arborea_%281%29.jpg',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brugmansia_arborea_(1).jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Brugmansia_aurea', gbifKey: 2928807
   },
   {
@@ -67,7 +67,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Flor tubular roja colgante', 'Trepadora con zarcillos', 'Flor de forma alargada'],
     similarSpeciesSlugs: ['brownea-grandiceps', 'heliconia'],
     description: 'Passiflora endémica de los Andes colombianos, de flores rojas tubulares colgantes muy ornamentales.',
-    usesNotes: 'Ornamental; relacionada con frutas de pasifloras.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Passiflora_antioquiensis_-_D7-11-4710.jpg/960px-Passiflora_antioquiensis_-_D7-11-4710.jpg',
+    usesNotes: 'Ornamental; relacionada con frutas de pasifloras.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Passiflora_antioquiensis_-_D7-11-4710.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Passiflora_antioquiensis', gbifKey: 2874202
   },
   {
@@ -78,7 +78,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Inflorescencia globosa roja intensa', 'Hojas compuestas colgantes jóvenes', 'Árbol ornamental'],
     similarSpeciesSlugs: ['curuba-antioquena', 'heliconia'],
     description: 'Árbol ornamental tropical con inflorescencias grandes en forma de pompón rojo/rosado.',
-    usesNotes: 'Ornamental en parques y jardines.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Brownea_grandiceps.JPG/960px-Brownea_grandiceps.JPG',
+    usesNotes: 'Ornamental en parques y jardines.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brownea_grandiceps.JPG?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Brownea_grandiceps', gbifKey: 2976245
   },
   {
@@ -89,7 +89,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Flores con pétalos ondulados amarillo y café', 'Racimo con muchas flores', 'Orquídea de bosque de niebla'],
     similarSpeciesSlugs: ['orquidea-cattleya-trianae', 'cattleya-schroederae'],
     description: 'Orquídea endémica de bosque altoandino, muy valorada por sus flores grandes y patrones de color.',
-    usesNotes: 'Ornamental; comercio regulado.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Odontoglossum_luteopurpureum_%28as_Odontoglossum_radiatum%29_-_pl._12_-_Bateman%2C_Monogr._Odont.jpg/960px-Odontoglossum_luteopurpureum_%28as_Odontoglossum_radiatum%29_-_pl._12_-_Bateman%2C_Monogr._Odont.jpg',
+    usesNotes: 'Ornamental; comercio regulado.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Odontoglossum_luteopurpureum_(as_Odontoglossum_radiatum)_-_pl._12_-_Bateman,_Monogr._Odont.jpg?width=960',
     imageCredit: 'Wikimedia Commons (Public Domain)', referenceUrl: 'https://en.wikipedia.org/wiki/Oncidium_luteopurpureum', gbifKey: 2814010
   },
   {
@@ -100,7 +100,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Flor triangular con sépalos largos en punta', 'Color rojo intenso', 'Pequeña, de bosque de niebla'],
     similarSpeciesSlugs: ['cattleya-schroederae', 'odontoglossum-luteopurpureum'],
     description: 'Orquídea altoandina endémica, famosa por su flor roja en forma triangular con colas largas.',
-    usesNotes: 'Ornamental; vulnerable por recolección.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Masdevallia_coccinea_-_Flickr_003.jpg/960px-Masdevallia_coccinea_-_Flickr_003.jpg',
+    usesNotes: 'Ornamental; vulnerable por recolección.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Masdevallia_coccinea_-_Flickr_003.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Masdevallia_coccinea', gbifKey: 2818321
   },
   {
@@ -111,7 +111,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Racimo de florecitas naranjas/rojas', 'Tallos tipo caña', 'Crece terrestre o sobre rocas'],
     similarSpeciesSlugs: ['masdevallia-coccinea', 'dahlia-imperialis'],
     description: 'Orquídea terrestre/litófita de colores cálidos, común en taludes y áreas abiertas andinas.',
-    usesNotes: 'Ornamental de jardín.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Epidendrum_ibaguense_kz1.jpg/960px-Epidendrum_ibaguense_kz1.jpg',
+    usesNotes: 'Ornamental de jardín.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Epidendrum_ibaguense_kz1.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Epidendrum_ibaguense', gbifKey: 5320809
   },
   {
@@ -122,7 +122,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Flores grandes tipo margarita colgantes', 'Planta alta (hasta 4 m)', 'Tallos huecos tipo bambú'],
     similarSpeciesSlugs: ['borrachero', 'epidendrum-ibaguense'],
     description: 'Dalia de gran porte que florece en épocas secas en la zona andina, con flores vistosas colgantes.',
-    usesNotes: 'Ornamental tradicional en cercas vivas.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Dahlia_imperialis_%28Flower%29.jpg/960px-Dahlia_imperialis_%28Flower%29.jpg',
+    usesNotes: 'Ornamental tradicional en cercas vivas.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dahlia_imperialis_(Flower).jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Dahlia_imperialis', gbifKey: 3092957
   },
   {
@@ -133,7 +133,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Inflorescencia en cono/brácteas rojas o amarillas', 'Tallo en espiral', 'Hojas dispuestas en espiral'],
     similarSpeciesSlugs: ['heliconia-orthotricha', 'heliconia'],
     description: 'Hierba tropical de tallo espiralado con inflorescencias cónicas coloridas, común en bordes húmedos.',
-    usesNotes: 'Ornamental; usos tradicionales locales.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Costus_scaber.jpg/960px-Costus_scaber.jpg',
+    usesNotes: 'Ornamental; usos tradicionales locales.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Costus_scaber.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Costus_lasius', gbifKey: 2757022
   },
   {
@@ -144,7 +144,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Espata brillante en forma de corazón', 'Espádice central amarillo', 'Hojas acorazonadas'],
     similarSpeciesSlugs: ['brownea-grandiceps', 'heliconia'],
     description: 'Planta de sotobosque húmedo con espata cerosa muy vistosa. Ampliamente cultivada en Colombia.',
-    usesNotes: 'Ornamental; importante en floricultura de exportación.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Anthurium_andraeanum2.jpg/960px-Anthurium_andraeanum2.jpg',
+    usesNotes: 'Ornamental; importante en floricultura de exportación.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Anthurium_andraeanum2.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Anthurium_andraeanum', gbifKey: 2872744
   },
   {
@@ -155,7 +155,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Racimo colgante de flores tubulares', 'Puntas de pétalos verdes', 'Trepadora de páramo/bosque alto'],
     similarSpeciesSlugs: ['curuba-antioquena', 'dalia-arborea'],
     description: 'Bejuco andino de flores tubulares colgantes en tonos cálidos, común en bordes de bosque y páramo.',
-    usesNotes: 'Ornamental; visitada por colibríes.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bomarea_multiflora_%2814601783162%29.jpg/960px-Bomarea_multiflora_%2814601783162%29.jpg',
+    usesNotes: 'Ornamental; visitada por colibríes.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bomarea_multiflora_(14601783162).jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Bomarea_multiflora', gbifKey: 2753920
   },
   {
@@ -166,7 +166,7 @@ export const seedPlants: Plant[] = [
     keyTraits: ['Flor grande tipo Cattleya pero efímera', 'Tallos altos tipo caña', 'Crece terrestre en taludes húmedos'],
     similarSpeciesSlugs: ['orquidea-cattleya-trianae', 'epidendrum-ibaguense'],
     description: 'Orquídea terrestre de tallos largos y flores grandes y delicadas que suelen durar poco tiempo.',
-    usesNotes: 'Ornamental.', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Sobralia_decora_-_Tapanti_region_of_Costa_Rica.jpg/960px-Sobralia_decora_-_Tapanti_region_of_Costa_Rica.jpg',
+    usesNotes: 'Ornamental.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sobralia_decora_-_Tapanti_region_of_Costa_Rica.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Sobralia_decora', gbifKey: 2812098
   }
 ];

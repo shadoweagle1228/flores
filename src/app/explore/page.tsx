@@ -85,7 +85,7 @@ export default function ExplorePage() {
           <Link key={p.id} href={`/species/${p.slug}`} className="card overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg">
             <div className="aspect-[4/3] bg-forest-100 dark:bg-forest-900">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={p.imageUrl} alt={p.commonNames[0]} className="h-full w-full object-cover" loading="lazy" />
+              <img src={p.imageUrl} alt={p.commonNames[0]} className="h-full w-full object-cover" loading="lazy" onError={(e:any)=>{e.currentTarget.onerror=null;e.currentTarget.src="/icons/icon-512.svg";}} />
             </div>
             <div className="p-4">
               <div className="flex flex-wrap gap-2">
