@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6fbf7;
+  --fg: #183126;
+  --muted: #5f7a6d;
+  --card: #ffffff;
+  --ring: #3f845f;
+}
+
+.dark {
+  --bg: #0f1f19;
+  --fg: #e8f3ec;
+  --muted: #a7c2b5;
+  --card: #162a22;
+  --ring: #62a17c;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: var(--fg);
+  background: var(--bg);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .container-app {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .card {
+    @apply rounded-2xl border border-forest-100 bg-white shadow-soft dark:border-forest-800 dark:bg-forest-950/40;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest-600 px-5 py-3 text-base font-semibold text-white transition hover:bg-forest-700 active:scale-[0.99] disabled:opacity-60;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-forest-200 bg-white px-5 py-3 text-base font-semibold text-forest-800 transition hover:bg-forest-50 active:scale-[0.99] dark:border-forest-700 dark:bg-transparent dark:text-forest-100 dark:hover:bg-forest-900;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full bg-forest-100 px-3 py-1 text-xs font-medium text-forest-800 dark:bg-forest-900 dark:text-forest-100;
+  }
+  .input {
+    @apply w-full rounded-xl border border-forest-200 bg-white px-4 py-3 text-sm outline-none ring-forest-400 focus:ring-2 dark:border-forest-700 dark:bg-forest-950 dark:text-forest-50;
+  }
+  .label {
+    @apply mb-1 block text-sm font-medium text-forest-800 dark:text-forest-100;
+  }
+}
+
+/* safe area for mobile bottom nav */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}

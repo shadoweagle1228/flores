@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="FloraCO">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#62a17c"/>
+      <stop offset="100%" stop-color="#27543e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <g fill="none" stroke="#f4fbf7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 400V210"/>
+    <path d="M256 300c-52 0-96-30-124-78 52-6 96 12 124 50"/>
+    <path d="M256 258c46-6 84-34 108-78-52-6-92 12-120 50"/>
+    <path d="M256 190c0-50 24-94 68-122 10 50-2 94-36 128"/>
+  </g>
+  <circle cx="256" cy="152" r="18" fill="#f7e7a1"/>
+  <text x="256" y="452" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="middle" fill="#f4fbf7">FloraCO</text>
+</svg>
