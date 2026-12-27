@@ -1,0 +1,4311 @@
+{
+  "generatedAt": "2026-12-27T04:56:10.826Z",
+  "source": "iNaturalist",
+  "place": {
+    "id": 12739,
+    "name": "Quindío, Colombia"
+  },
+  "count": 100,
+  "items": [
+    {
+      "id": "inat-52821",
+      "slug": "achillea-millefolium",
+      "scientificName": "Achillea millefolium",
+      "family": "Plantae",
+      "commonNames": [
+        "Milenrama eurasiática",
+        "Achillea millefolium"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "354466 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Milenrama eurasiática (Achillea millefolium) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4902/medium.jpg",
+      "imageCredit": "(c) Steve Guttman, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52821",
+      "inatTaxonId": 52821,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-47602",
+      "slug": "taraxacum-officinale",
+      "scientificName": "Taraxacum officinale",
+      "family": "Plantae",
+      "commonNames": [
+        "diente de león",
+        "Taraxacum officinale"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "293896 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "diente de león (Taraxacum officinale) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23575133/medium.jpg",
+      "imageCredit": "(c) Paul Reeves, some rights reserved (CC BY-NC-SA), uploaded by Paul Reeves",
+      "referenceUrl": "https://www.inaturalist.org/taxa/47602",
+      "inatTaxonId": 47602,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55745",
+      "slug": "trifolium-repens",
+      "scientificName": "Trifolium repens",
+      "family": "Plantae",
+      "commonNames": [
+        "Trébol blanco",
+        "Trifolium repens"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "269058 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Trébol blanco (Trifolium repens) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/687662617/medium.jpg",
+      "imageCredit": "(c) Gennadiy Okatov, some rights reserved (CC BY-NC), uploaded by Gennadiy Okatov",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55745",
+      "inatTaxonId": 55745,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51875",
+      "slug": "trifolium-pratense",
+      "scientificName": "Trifolium pratense",
+      "family": "Plantae",
+      "commonNames": [
+        "Trébol rojo eurasiático",
+        "Trifolium pratense"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "253862 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Trébol rojo eurasiático (Trifolium pratense) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/497714788/medium.jpg",
+      "imageCredit": "(c) Robert GLOD, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51875",
+      "inatTaxonId": 51875,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56061",
+      "slug": "alliaria-petiolata",
+      "scientificName": "Alliaria petiolata",
+      "family": "Plantae",
+      "commonNames": [
+        "Hierba del Ajo",
+        "Alliaria petiolata"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "227908 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Hierba del Ajo (Alliaria petiolata) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3542548/medium.jpg",
+      "imageCredit": "(c) 57Andrew, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56061",
+      "inatTaxonId": 56061,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-76610",
+      "slug": "daucus-carota",
+      "scientificName": "Daucus carota",
+      "family": "Plantae",
+      "commonNames": [
+        "Zanahoria",
+        "Daucus carota"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "225845 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Zanahoria (Daucus carota) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/84336733/medium.jpeg",
+      "imageCredit": "(c) Michelle Layton, all rights reserved, uploaded by Michelle Layton",
+      "referenceUrl": "https://www.inaturalist.org/taxa/76610",
+      "inatTaxonId": 76610,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-52764",
+      "slug": "prunella-vulgaris",
+      "scientificName": "Prunella vulgaris",
+      "family": "Plantae",
+      "commonNames": [
+        "Bretónica",
+        "Prunella vulgaris"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "216445 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Bretónica (Prunella vulgaris) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264671880/medium.jpeg",
+      "imageCredit": "no rights reserved, uploaded by Brady Reed",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52764",
+      "inatTaxonId": 52764,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55830",
+      "slug": "glechoma-hederacea",
+      "scientificName": "Glechoma hederacea",
+      "family": "Plantae",
+      "commonNames": [
+        "hiedra terrestre",
+        "Glechoma hederacea"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "215880 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "hiedra terrestre (Glechoma hederacea) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/120485104/medium.jpg",
+      "imageCredit": "(c) Patrick Sarama, all rights reserved, uploaded by Patrick Sarama",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55830",
+      "inatTaxonId": 55830,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53178",
+      "slug": "plantago-lanceolata",
+      "scientificName": "Plantago lanceolata",
+      "family": "Plantae",
+      "commonNames": [
+        "Llantén menor",
+        "Plantago lanceolata"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "204858 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Llantén menor (Plantago lanceolata) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384758481/medium.jpg",
+      "imageCredit": "(c) Miroslav Marić, some rights reserved (CC BY-NC), uploaded by Miroslav Marić",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53178",
+      "inatTaxonId": 53178,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-47911",
+      "slug": "asclepias-syriaca",
+      "scientificName": "Asclepias syriaca",
+      "family": "Plantae",
+      "commonNames": [
+        "algodoncillo común",
+        "Asclepias syriaca"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "203039 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "algodoncillo común (Asclepias syriaca) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99923276/medium.jpg",
+      "imageCredit": "(c) csozanne, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/47911",
+      "inatTaxonId": 47911,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-47726",
+      "slug": "acer-negundo",
+      "scientificName": "Acer negundo",
+      "family": "Plantae",
+      "commonNames": [
+        "Negundo",
+        "Acer negundo"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "202178 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Negundo (Acer negundo) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207922999/medium.jpg",
+      "imageCredit": "(c) Евгений Егорейченков, some rights reserved (CC BY), uploaded by Евгений Егорейченков",
+      "referenceUrl": "https://www.inaturalist.org/taxa/47726",
+      "inatTaxonId": 47726,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-52989",
+      "slug": "cirsium-vulgare",
+      "scientificName": "Cirsium vulgare",
+      "family": "Plantae",
+      "commonNames": [
+        "Cardo común",
+        "Cirsium vulgare"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "200795 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Cardo común (Cirsium vulgare) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306770747/medium.jpeg",
+      "imageCredit": "(c) Sabine Atteln, some rights reserved (CC BY-NC), uploaded by Sabine Atteln",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52989",
+      "inatTaxonId": 52989,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-59029",
+      "slug": "verbascum-thapsus",
+      "scientificName": "Verbascum thapsus",
+      "family": "Plantae",
+      "commonNames": [
+        "Gordolobo común",
+        "Verbascum thapsus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "199057 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Gordolobo común (Verbascum thapsus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/44885369/medium.jpg",
+      "imageCredit": "(c) Craig Evans, all rights reserved, uploaded by Craig Evans",
+      "referenceUrl": "https://www.inaturalist.org/taxa/59029",
+      "inatTaxonId": 59029,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-60132",
+      "slug": "cirsium-arvense",
+      "scientificName": "Cirsium arvense",
+      "family": "Plantae",
+      "commonNames": [
+        "cardo cundidor",
+        "Cirsium arvense"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "196040 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "cardo cundidor (Cirsium arvense) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333452083/medium.jpg",
+      "imageCredit": "(c) Adja Gaye, some rights reserved (CC BY-NC), uploaded by Adja Gaye",
+      "referenceUrl": "https://www.inaturalist.org/taxa/60132",
+      "inatTaxonId": 60132,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-48599",
+      "slug": "phytolacca-americana",
+      "scientificName": "Phytolacca americana",
+      "family": "Plantae",
+      "commonNames": [
+        "Hierba carmín",
+        "Phytolacca americana"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "195135 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Hierba carmín (Phytolacca americana) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164206478/medium.jpeg",
+      "imageCredit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+      "referenceUrl": "https://www.inaturalist.org/taxa/48599",
+      "inatTaxonId": 48599,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-52913",
+      "slug": "cichorium-intybus",
+      "scientificName": "Cichorium intybus",
+      "family": "Plantae",
+      "commonNames": [
+        "Achicoria",
+        "Cichorium intybus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "194550 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Achicoria (Cichorium intybus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/444383501/medium.jpeg",
+      "imageCredit": "(c) Ethan Beaver, some rights reserved (CC BY-NC), uploaded by Ethan Beaver",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52913",
+      "inatTaxonId": 52913,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55882",
+      "slug": "hedera-helix",
+      "scientificName": "Hedera helix",
+      "family": "Plantae",
+      "commonNames": [
+        "Hiedra euroasiática",
+        "Hedera helix"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "191170 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Hiedra euroasiática (Hedera helix) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38428455/medium.jpeg",
+      "imageCredit": "(c) Marianna Boi, some rights reserved (CC BY), uploaded by Marianna Boi",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55882",
+      "inatTaxonId": 55882,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-204321",
+      "slug": "ficaria-verna",
+      "scientificName": "Ficaria verna",
+      "family": "Plantae",
+      "commonNames": [
+        "celidonia menor",
+        "Ficaria verna"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "183306 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "celidonia menor (Ficaria verna) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7034063/medium.jpg",
+      "imageCredit": "(c) Bernard Picton, some rights reserved (CC BY), uploaded by Bernard Picton",
+      "referenceUrl": "https://www.inaturalist.org/taxa/204321",
+      "inatTaxonId": 204321,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-564969",
+      "slug": "chamaenerion-angustifolium",
+      "scientificName": "Chamaenerion angustifolium",
+      "family": "Plantae",
+      "commonNames": [
+        "adelfilla de hoja estrecha",
+        "Chamaenerion angustifolium"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "180994 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "adelfilla de hoja estrecha (Chamaenerion angustifolium) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/589781308/medium.jpg",
+      "imageCredit": "(c) textman, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/564969",
+      "inatTaxonId": 564969,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-58732",
+      "slug": "toxicodendron-radicans",
+      "scientificName": "Toxicodendron radicans",
+      "family": "Plantae",
+      "commonNames": [
+        "hiedra venenosa",
+        "Toxicodendron radicans"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "177752 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "hiedra venenosa (Toxicodendron radicans) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61276703/medium.jpg",
+      "imageCredit": "(c) floricole, some rights reserved (CC BY-NC), uploaded by floricole",
+      "referenceUrl": "https://www.inaturalist.org/taxa/58732",
+      "inatTaxonId": 58732,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-48098",
+      "slug": "acer-rubrum",
+      "scientificName": "Acer rubrum",
+      "family": "Plantae",
+      "commonNames": [
+        "arce rojo",
+        "Acer rubrum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "171401 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "arce rojo (Acer rubrum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/371065093/medium.jpg",
+      "imageCredit": "no rights reserved, uploaded by mefisher",
+      "referenceUrl": "https://www.inaturalist.org/taxa/48098",
+      "inatTaxonId": 48098,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55851",
+      "slug": "lamium-purpureum",
+      "scientificName": "Lamium purpureum",
+      "family": "Plantae",
+      "commonNames": [
+        "lamio púrpura",
+        "Lamium purpureum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "171193 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "lamio púrpura (Lamium purpureum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/371086451/medium.jpg",
+      "imageCredit": "(c) Katrina Winthrop, some rights reserved (CC BY-NC), uploaded by Katrina Winthrop",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55851",
+      "inatTaxonId": 55851,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-50278",
+      "slug": "parthenocissus-quinquefolia",
+      "scientificName": "Parthenocissus quinquefolia",
+      "family": "Plantae",
+      "commonNames": [
+        "Parra virgen",
+        "Parthenocissus quinquefolia"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "170275 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Parra virgen (Parthenocissus quinquefolia) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/428768/medium.jpg",
+      "imageCredit": "(c) Suzanne Cadwell, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/50278",
+      "inatTaxonId": 50278,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51884",
+      "slug": "urtica-dioica",
+      "scientificName": "Urtica dioica",
+      "family": "Plantae",
+      "commonNames": [
+        "ortiga",
+        "Urtica dioica"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "168469 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "ortiga (Urtica dioica) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/600736605/medium.jpg",
+      "imageCredit": "(c) Christine Roussel, all rights reserved, uploaded by Christine Roussel",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51884",
+      "inatTaxonId": 51884,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-47435",
+      "slug": "lotus-corniculatus",
+      "scientificName": "Lotus corniculatus",
+      "family": "Plantae",
+      "commonNames": [
+        "zapaticos de la Virgen",
+        "Lotus corniculatus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "164775 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "zapaticos de la Virgen (Lotus corniculatus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10133360/medium.jpg",
+      "imageCredit": "(c) Andreas Rockstein, some rights reserved (CC BY-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/47435",
+      "inatTaxonId": 47435,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55563",
+      "slug": "bellis-perennis",
+      "scientificName": "Bellis perennis",
+      "family": "Plantae",
+      "commonNames": [
+        "Margarita común europea",
+        "Bellis perennis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "163589 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Margarita común europea (Bellis perennis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/515847774/medium.jpg",
+      "imageCredit": "(c) m.dolores paderne sa…, some rights reserved (CC BY-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55563",
+      "inatTaxonId": 55563,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55925",
+      "slug": "geranium-robertianum",
+      "scientificName": "Geranium robertianum",
+      "family": "Plantae",
+      "commonNames": [
+        "geranio de San Roberto",
+        "Geranium robertianum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "161904 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "geranio de San Roberto (Geranium robertianum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588668604/medium.jpg",
+      "imageCredit": "(c) mauro_fioretto, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55925",
+      "inatTaxonId": 55925,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-52856",
+      "slug": "artemisia-vulgaris",
+      "scientificName": "Artemisia vulgaris",
+      "family": "Plantae",
+      "commonNames": [
+        "artemisa",
+        "Artemisia vulgaris"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "160067 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "artemisa (Artemisia vulgaris) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50326984/medium.jpg",
+      "imageCredit": "(c) dgorrill, some rights reserved (CC BY-NC-SA), uploaded by dgorrill",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52856",
+      "inatTaxonId": 52856,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56057",
+      "slug": "leucanthemum-vulgare",
+      "scientificName": "Leucanthemum vulgare",
+      "family": "Plantae",
+      "commonNames": [
+        "margarita",
+        "Leucanthemum vulgare"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "157753 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "margarita (Leucanthemum vulgare) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385004026/medium.jpg",
+      "imageCredit": "(c) Ben Zerante, some rights reserved (CC BY-NC), uploaded by Ben Zerante",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56057",
+      "inatTaxonId": 56057,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-54763",
+      "slug": "acer-platanoides",
+      "scientificName": "Acer platanoides",
+      "family": "Plantae",
+      "commonNames": [
+        "Arce de Noruega",
+        "Acer platanoides"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "153297 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Arce de Noruega (Acer platanoides) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/87307303/medium.jpeg",
+      "imageCredit": "(c) tauntonguy02780, some rights reserved (CC BY-NC), uploaded by tauntonguy02780",
+      "referenceUrl": "https://www.inaturalist.org/taxa/54763",
+      "inatTaxonId": 54763,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-61321",
+      "slug": "lythrum-salicaria",
+      "scientificName": "Lythrum salicaria",
+      "family": "Plantae",
+      "commonNames": [
+        "Arroyuela eurasiática",
+        "Lythrum salicaria"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "153190 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Arroyuela eurasiática (Lythrum salicaria) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/397743695/medium.jpg",
+      "imageCredit": "(c) brodo, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/61321",
+      "inatTaxonId": 61321,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-64237",
+      "slug": "phragmites-australis",
+      "scientificName": "Phragmites australis",
+      "family": "Plantae",
+      "commonNames": [
+        "Carrizo",
+        "Phragmites australis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "147294 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Carrizo (Phragmites australis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590394681/medium.jpg",
+      "imageCredit": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain",
+      "referenceUrl": "https://www.inaturalist.org/taxa/64237",
+      "inatTaxonId": 64237,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56088",
+      "slug": "robinia-pseudoacacia",
+      "scientificName": "Robinia pseudoacacia",
+      "family": "Plantae",
+      "commonNames": [
+        "Acacia falsa",
+        "Robinia pseudoacacia"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "146230 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Acacia falsa (Robinia pseudoacacia) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37431398/medium.jpeg",
+      "imageCredit": "(c) Eric Koberle, some rights reserved (CC BY-NC), uploaded by Eric Koberle",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56088",
+      "inatTaxonId": 56088,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-47888",
+      "slug": "impatiens-capensis",
+      "scientificName": "Impatiens capensis",
+      "family": "Plantae",
+      "commonNames": [
+        "balsamina naranja",
+        "Impatiens capensis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "146030 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "balsamina naranja (Impatiens capensis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/160096279/medium.jpg",
+      "imageCredit": "(c) Melina Keighron, all rights reserved, uploaded by Melina Keighron",
+      "referenceUrl": "https://www.inaturalist.org/taxa/47888",
+      "inatTaxonId": 47888,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-76907",
+      "slug": "erigeron-canadensis",
+      "scientificName": "Erigeron canadensis",
+      "family": "Plantae",
+      "commonNames": [
+        "Hierba carnicera",
+        "Erigeron canadensis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "145861 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Hierba carnicera (Erigeron canadensis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220777535/medium.jpg",
+      "imageCredit": "(c) Scott Morris, some rights reserved (CC BY), uploaded by Scott Morris",
+      "referenceUrl": "https://www.inaturalist.org/taxa/76907",
+      "inatTaxonId": 76907,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56222",
+      "slug": "tussilago-farfara",
+      "scientificName": "Tussilago farfara",
+      "family": "Plantae",
+      "commonNames": [
+        "fárfara",
+        "Tussilago farfara"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "142433 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "fárfara (Tussilago farfara) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597146847/medium.jpg",
+      "imageCredit": "(c) snsergeevna, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56222",
+      "inatTaxonId": 56222,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53059",
+      "slug": "galium-aparine",
+      "scientificName": "Galium aparine",
+      "family": "Plantae",
+      "commonNames": [
+        "amor del hortelano",
+        "Galium aparine"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "141829 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "amor del hortelano (Galium aparine) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/79984095/medium.jpg",
+      "imageCredit": "(c) Magnus Hagdorn, some rights reserved (CC BY-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53059",
+      "inatTaxonId": 53059,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56077",
+      "slug": "hypericum-perforatum",
+      "scientificName": "Hypericum perforatum",
+      "family": "Plantae",
+      "commonNames": [
+        "Hierba de San Juan",
+        "Hypericum perforatum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "141312 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Hierba de San Juan (Hypericum perforatum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/283622526/medium.jpg",
+      "imageCredit": "(c) akolter, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56077",
+      "inatTaxonId": 56077,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-54834",
+      "slug": "prunus-serotina",
+      "scientificName": "Prunus serotina",
+      "family": "Plantae",
+      "commonNames": [
+        "Capulín",
+        "Prunus serotina"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "141269 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Capulín (Prunus serotina) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14006/medium.jpg",
+      "imageCredit": "(c) Danny Barron, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/54834",
+      "inatTaxonId": 54834,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53021",
+      "slug": "convolvulus-arvensis",
+      "scientificName": "Convolvulus arvensis",
+      "family": "Plantae",
+      "commonNames": [
+        "Correhuela de Eurasia",
+        "Convolvulus arvensis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "140880 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Correhuela de Eurasia (Convolvulus arvensis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/209325684/medium.jpg",
+      "imageCredit": "(c) vivienratcliffe, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53021",
+      "inatTaxonId": 53021,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-57278",
+      "slug": "ailanthus-altissima",
+      "scientificName": "Ailanthus altissima",
+      "family": "Plantae",
+      "commonNames": [
+        "Árbol del cielo",
+        "Ailanthus altissima"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "árbol",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "139867 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Árbol del cielo (Ailanthus altissima) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/148499118/medium.jpeg",
+      "imageCredit": "(c) Miguel Afonso, some rights reserved (CC BY-NC), uploaded by Miguel Afonso",
+      "referenceUrl": "https://www.inaturalist.org/taxa/57278",
+      "inatTaxonId": 57278,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55620",
+      "slug": "solanum-dulcamara",
+      "scientificName": "Solanum dulcamara",
+      "family": "Plantae",
+      "commonNames": [
+        "dulcámara",
+        "Solanum dulcamara"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "139175 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "dulcámara (Solanum dulcamara) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773458252/medium.jpg",
+      "imageCredit": "(c) orika_taniguchi, some rights reserved (CC BY-NC), uploaded by orika_taniguchi",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55620",
+      "inatTaxonId": 55620,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55757",
+      "slug": "chelidonium-majus",
+      "scientificName": "Chelidonium majus",
+      "family": "Plantae",
+      "commonNames": [
+        "celidonia mayor",
+        "Chelidonium majus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "138309 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "celidonia mayor (Chelidonium majus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/202516664/medium.jpeg",
+      "imageCredit": "(c) Ken Potter, alcuni diritti riservati (CC BY-NC), caricata da Ken Potter",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55757",
+      "inatTaxonId": 55757,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-78882",
+      "slug": "rosa-multiflora",
+      "scientificName": "Rosa multiflora",
+      "family": "Plantae",
+      "commonNames": [
+        "rosa novia",
+        "Rosa multiflora"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "136853 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "rosa novia (Rosa multiflora) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4170732/medium.jpg",
+      "imageCredit": "(c) Dan Mullen, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/78882",
+      "inatTaxonId": 78882,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-58961",
+      "slug": "plantago-major",
+      "scientificName": "Plantago major",
+      "family": "Plantae",
+      "commonNames": [
+        "Cancerina euroasiática",
+        "Plantago major"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "136766 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Cancerina euroasiática (Plantago major) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349979346/medium.jpeg",
+      "imageCredit": "(c) Reiner Richter, some rights reserved (CC BY-NC-SA), uploaded by Reiner Richter",
+      "referenceUrl": "https://www.inaturalist.org/taxa/58961",
+      "inatTaxonId": 58961,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-49005",
+      "slug": "quercus-rubra",
+      "scientificName": "Quercus rubra",
+      "family": "Plantae",
+      "commonNames": [
+        "roble rojo americano",
+        "Quercus rubra"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "134047 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "roble rojo americano (Quercus rubra) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2592222/medium.jpg",
+      "imageCredit": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+      "referenceUrl": "https://www.inaturalist.org/taxa/49005",
+      "inatTaxonId": 49005,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-49202",
+      "slug": "fagus-grandifolia",
+      "scientificName": "Fagus grandifolia",
+      "family": "Plantae",
+      "commonNames": [
+        "Haya americana",
+        "Fagus grandifolia"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "130981 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Haya americana (Fagus grandifolia) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9216901/medium.jpeg",
+      "imageCredit": "(c) Sara Rall, some rights reserved (CC BY-NC), uploaded by Sara Rall",
+      "referenceUrl": "https://www.inaturalist.org/taxa/49202",
+      "inatTaxonId": 49202,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55971",
+      "slug": "tanacetum-vulgare",
+      "scientificName": "Tanacetum vulgare",
+      "family": "Plantae",
+      "commonNames": [
+        "tanaceto",
+        "Tanacetum vulgare"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "129745 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "tanaceto (Tanacetum vulgare) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45581182/medium.jpg",
+      "imageCredit": "(c) Robert D Stevenson, some rights reserved (CC BY-NC), uploaded by Robert D Stevenson",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55971",
+      "inatTaxonId": 55971,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-79109",
+      "slug": "silene-latifolia",
+      "scientificName": "Silene latifolia",
+      "family": "Plantae",
+      "commonNames": [
+        "colleja",
+        "Silene latifolia"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "128842 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "colleja (Silene latifolia) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301833921/medium.jpeg",
+      "imageCredit": "(c) quandary, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/79109",
+      "inatTaxonId": 79109,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-47687",
+      "slug": "erodium-cicutarium",
+      "scientificName": "Erodium cicutarium",
+      "family": "Plantae",
+      "commonNames": [
+        "aguja del pastor",
+        "Erodium cicutarium"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "127210 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "aguja del pastor (Erodium cicutarium) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/181611272/medium.jpeg",
+      "imageCredit": "(c) Heather Chamberlain, all rights reserved, uploaded by Heather Chamberlain",
+      "referenceUrl": "https://www.inaturalist.org/taxa/47687",
+      "inatTaxonId": 47687,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-119048",
+      "slug": "ageratina-altissima",
+      "scientificName": "Ageratina altissima",
+      "family": "Plantae",
+      "commonNames": [
+        "Raíz de víbora blanca",
+        "Ageratina altissima"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "126079 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Raíz de víbora blanca (Ageratina altissima) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/162191139/medium.jpg",
+      "imageCredit": "(c) Dan Mullen, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/119048",
+      "inatTaxonId": 119048,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55666",
+      "slug": "veronica-persica",
+      "scientificName": "Veronica persica",
+      "family": "Plantae",
+      "commonNames": [
+        "Azulete pérsico",
+        "Veronica persica"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "125948 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Azulete pérsico (Veronica persica) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472978578/medium.jpeg",
+      "imageCredit": "(c) liriodendron_tulipifera, some rights reserved (CC BY-NC), uploaded by liriodendron_tulipifera",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55666",
+      "inatTaxonId": 55666,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-49658",
+      "slug": "liquidambar-styraciflua",
+      "scientificName": "Liquidambar styraciflua",
+      "family": "Plantae",
+      "commonNames": [
+        "Liquidámbar",
+        "Liquidambar styraciflua"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "123049 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Liquidámbar (Liquidambar styraciflua) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/239888168/medium.jpeg",
+      "imageCredit": "(c) Randy Puckett, some rights reserved (CC BY-NC), uploaded by Randy Puckett",
+      "referenceUrl": "https://www.inaturalist.org/taxa/49658",
+      "inatTaxonId": 49658,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-49477",
+      "slug": "monotropa-uniflora",
+      "scientificName": "Monotropa uniflora",
+      "family": "Plantae",
+      "commonNames": [
+        "pipa de indio",
+        "Monotropa uniflora"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "121847 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "pipa de indio (Monotropa uniflora) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777657543/medium.jpg",
+      "imageCredit": "(c) meredith_nutting, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/49477",
+      "inatTaxonId": 49477,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-48229",
+      "slug": "ranunculus-repens",
+      "scientificName": "Ranunculus repens",
+      "family": "Plantae",
+      "commonNames": [
+        "Botón de oro europeo",
+        "Ranunculus repens"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "121491 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Botón de oro europeo (Ranunculus repens) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38652836/medium.jpeg",
+      "imageCredit": "(c) Reiner Richter, some rights reserved (CC BY-NC-SA), uploaded by Reiner Richter",
+      "referenceUrl": "https://www.inaturalist.org/taxa/48229",
+      "inatTaxonId": 48229,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-49288",
+      "slug": "podophyllum-peltatum",
+      "scientificName": "Podophyllum peltatum",
+      "family": "Plantae",
+      "commonNames": [
+        "Ipecacuana de la Carolina",
+        "Podophyllum peltatum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "120919 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Ipecacuana de la Carolina (Podophyllum peltatum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35674124/medium.jpg",
+      "imageCredit": "no rights reserved, uploaded by mefisher",
+      "referenceUrl": "https://www.inaturalist.org/taxa/49288",
+      "inatTaxonId": 49288,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-50790",
+      "slug": "linaria-vulgaris",
+      "scientificName": "Linaria vulgaris",
+      "family": "Plantae",
+      "commonNames": [
+        "linaria común",
+        "Linaria vulgaris"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "120833 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "linaria común (Linaria vulgaris) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/542354433/medium.jpg",
+      "imageCredit": "(c) Maja Dumat, some rights reserved (CC BY)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/50790",
+      "inatTaxonId": 50790,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56133",
+      "slug": "quercus-robur",
+      "scientificName": "Quercus robur",
+      "family": "Plantae",
+      "commonNames": [
+        "roble común",
+        "Quercus robur"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "119431 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "roble común (Quercus robur) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110607739/medium.jpeg",
+      "imageCredit": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56133",
+      "inatTaxonId": 56133,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53294",
+      "slug": "sonchus-oleraceus",
+      "scientificName": "Sonchus oleraceus",
+      "family": "Plantae",
+      "commonNames": [
+        "Achicoria europea",
+        "Sonchus oleraceus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "119414 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Achicoria europea (Sonchus oleraceus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15490773/medium.jpeg",
+      "imageCredit": "(c) Barry Keith, some rights reserved (CC BY-NC), uploaded by Barry Keith",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53294",
+      "inatTaxonId": 53294,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56174",
+      "slug": "echium-vulgare",
+      "scientificName": "Echium vulgare",
+      "family": "Plantae",
+      "commonNames": [
+        "Viborera",
+        "Echium vulgare"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "119029 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Viborera (Echium vulgare) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130825766/medium.jpg",
+      "imageCredit": "(c) Javisa Hun, some rights reserved (CC BY-NC), uploaded by Javisa Hun",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56174",
+      "inatTaxonId": 56174,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51062",
+      "slug": "maianthemum-racemosum",
+      "scientificName": "Maianthemum racemosum",
+      "family": "Plantae",
+      "commonNames": [
+        "Solomon's plume",
+        "Maianthemum racemosum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "118090 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Solomon's plume (Maianthemum racemosum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/278896834/medium.jpg",
+      "imageCredit": "(c) thurmanjohnson, some rights reserved (CC BY-NC), uploaded by thurmanjohnson",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51062",
+      "inatTaxonId": 51062,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-52720",
+      "slug": "dactylis-glomerata",
+      "scientificName": "Dactylis glomerata",
+      "family": "Plantae",
+      "commonNames": [
+        "gallo",
+        "Dactylis glomerata"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "117776 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "gallo (Dactylis glomerata) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/103010705/medium.jpeg",
+      "imageCredit": "(c) Petr Kosachev, some rights reserved (CC BY-NC), uploaded by Petr Kosachev",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52720",
+      "inatTaxonId": 52720,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-62741",
+      "slug": "rudbeckia-hirta",
+      "scientificName": "Rudbeckia hirta",
+      "family": "Plantae",
+      "commonNames": [
+        "Margarita de ojos negros",
+        "Rudbeckia hirta"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "117597 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Margarita de ojos negros (Rudbeckia hirta) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20050503/medium.jpeg",
+      "imageCredit": "(c) germangirl, some rights reserved (CC BY-NC), uploaded by germangirl",
+      "referenceUrl": "https://www.inaturalist.org/taxa/62741",
+      "inatTaxonId": 62741,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-57824",
+      "slug": "sambucus-racemosa",
+      "scientificName": "Sambucus racemosa",
+      "family": "Plantae",
+      "commonNames": [
+        "saúco rojo",
+        "Sambucus racemosa"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "117008 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "saúco rojo (Sambucus racemosa) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23366234/medium.jpg",
+      "imageCredit": "no rights reserved, uploaded by neotrigonia",
+      "referenceUrl": "https://www.inaturalist.org/taxa/57824",
+      "inatTaxonId": 57824,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-77835",
+      "slug": "lonicera-japonica",
+      "scientificName": "Lonicera japonica",
+      "family": "Plantae",
+      "commonNames": [
+        "Madreselva asiática",
+        "Lonicera japonica"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "116826 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Madreselva asiática (Lonicera japonica) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/82705659/medium.jpg",
+      "imageCredit": "(c) Kimmie Paxton, some rights reserved (CC BY-NC), uploaded by Kimmie Paxton",
+      "referenceUrl": "https://www.inaturalist.org/taxa/77835",
+      "inatTaxonId": 77835,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-48502",
+      "slug": "cercis-canadensis",
+      "scientificName": "Cercis canadensis",
+      "family": "Plantae",
+      "commonNames": [
+        "duraznillo",
+        "Cercis canadensis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "116404 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "duraznillo (Cercis canadensis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146752176/medium.jpg",
+      "imageCredit": "(c) dbarronoss, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/48502",
+      "inatTaxonId": 48502,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-50310",
+      "slug": "arisaema-triphyllum",
+      "scientificName": "Arisaema triphyllum",
+      "family": "Plantae",
+      "commonNames": [
+        "Jack-in-the-Pulpit",
+        "Arisaema triphyllum"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "114586 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Jack-in-the-Pulpit (Arisaema triphyllum) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8204233/medium.jpg",
+      "imageCredit": "(c) Jason Hollinger, some rights reserved (CC BY)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/50310",
+      "inatTaxonId": 50310,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51147",
+      "slug": "crataegus-monogyna",
+      "scientificName": "Crataegus monogyna",
+      "family": "Plantae",
+      "commonNames": [
+        "majuelo",
+        "Crataegus monogyna"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "113715 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "majuelo (Crataegus monogyna) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/73530064/medium.jpeg",
+      "imageCredit": "(c) Annice Bridgett, all rights reserved, uploaded by Annice Bridgett",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51147",
+      "inatTaxonId": 51147,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53983",
+      "slug": "digitalis-purpurea",
+      "scientificName": "Digitalis purpurea",
+      "family": "Plantae",
+      "commonNames": [
+        "Dedalera",
+        "Digitalis purpurea"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "113545 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Dedalera (Digitalis purpurea) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179728943/medium.jpeg",
+      "imageCredit": "(c) z7nikon, some rights reserved (CC BY-NC), uploaded by z7nikon",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53983",
+      "inatTaxonId": 53983,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51610",
+      "slug": "veronica-chamaedrys",
+      "scientificName": "Veronica chamaedrys",
+      "family": "Plantae",
+      "commonNames": [
+        "Veronica Ojos de Pajaro",
+        "Veronica chamaedrys"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "111386 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Veronica Ojos de Pajaro (Veronica chamaedrys) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291786073/medium.jpg",
+      "imageCredit": "(c) Joseph Hubbard, some rights reserved (CC BY), uploaded by Joseph Hubbard",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51610",
+      "inatTaxonId": 51610,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53582",
+      "slug": "liriodendron-tulipifera",
+      "scientificName": "Liriodendron tulipifera",
+      "family": "Plantae",
+      "commonNames": [
+        "Tulípero de Virginia",
+        "Liriodendron tulipifera"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "110836 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Tulípero de Virginia (Liriodendron tulipifera) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/867903/medium.jpg",
+      "imageCredit": "(c) Kew on Flickr, some rights reserved (CC BY-NC-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53582",
+      "inatTaxonId": 53582,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-68205",
+      "slug": "larrea-tridentata",
+      "scientificName": "Larrea tridentata",
+      "family": "Plantae",
+      "commonNames": [
+        "Gobernadora",
+        "Larrea tridentata"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "110409 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Gobernadora (Larrea tridentata) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163141503/medium.jpg",
+      "imageCredit": "(c) arbyreed, some rights reserved (CC BY-NC-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/68205",
+      "inatTaxonId": 68205,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53197",
+      "slug": "rumex-crispus",
+      "scientificName": "Rumex crispus",
+      "family": "Plantae",
+      "commonNames": [
+        "Lengua de vaca eurasiática",
+        "Rumex crispus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "110207 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Lengua de vaca eurasiática (Rumex crispus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447224091/medium.jpeg",
+      "imageCredit": "(c) Joseph Knight, some rights reserved (CC BY-NC), uploaded by Joseph Knight",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53197",
+      "inatTaxonId": 53197,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-48225",
+      "slug": "eschscholzia-californica",
+      "scientificName": "Eschscholzia californica",
+      "family": "Plantae",
+      "commonNames": [
+        "Amapola de California",
+        "Eschscholzia californica"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "109439 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Amapola de California (Eschscholzia californica) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67227218/medium.jpg",
+      "imageCredit": "(c) pronghornranch67, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/48225",
+      "inatTaxonId": 48225,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-50298",
+      "slug": "fragaria-vesca",
+      "scientificName": "Fragaria vesca",
+      "family": "Plantae",
+      "commonNames": [
+        "Fresa",
+        "Fragaria vesca"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "109361 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Fresa (Fragaria vesca) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/134106423/medium.jpg",
+      "imageCredit": "(c) Алексей Афонин, some rights reserved (CC BY-NC), uploaded by Алексей Афонин",
+      "referenceUrl": "https://www.inaturalist.org/taxa/50298",
+      "inatTaxonId": 50298,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-52471",
+      "slug": "vicia-cracca",
+      "scientificName": "Vicia cracca",
+      "family": "Plantae",
+      "commonNames": [
+        "arveja silvestre",
+        "Vicia cracca"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "109169 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "arveja silvestre (Vicia cracca) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/83653817/medium.jpeg",
+      "imageCredit": "(c) Кит Синий, all rights reserved, uploaded by Кит Синий",
+      "referenceUrl": "https://www.inaturalist.org/taxa/52471",
+      "inatTaxonId": 52471,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-76897",
+      "slug": "erigeron-annuus",
+      "scientificName": "Erigeron annuus",
+      "family": "Plantae",
+      "commonNames": [
+        "Erigeron anual",
+        "Erigeron annuus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "108810 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Erigeron anual (Erigeron annuus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347747/medium.jpg",
+      "imageCredit": "(c) Dinesh Valke, some rights reserved (CC BY-NC-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/76897",
+      "inatTaxonId": 76897,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53298",
+      "slug": "stellaria-media",
+      "scientificName": "Stellaria media",
+      "family": "Plantae",
+      "commonNames": [
+        "hierba gallinera",
+        "Stellaria media"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "108729 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "hierba gallinera (Stellaria media) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119633713/medium.jpeg",
+      "imageCredit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53298",
+      "inatTaxonId": 53298,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56063",
+      "slug": "sorbus-aucuparia",
+      "scientificName": "Sorbus aucuparia",
+      "family": "Plantae",
+      "commonNames": [
+        "azarollo",
+        "Sorbus aucuparia"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "107365 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "azarollo (Sorbus aucuparia) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/241500722/medium.jpeg",
+      "imageCredit": "(c) Taylor, some rights reserved (CC BY-NC), uploaded by Taylor",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56063",
+      "inatTaxonId": 56063,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51044",
+      "slug": "sanguinaria-canadensis",
+      "scientificName": "Sanguinaria canadensis",
+      "family": "Plantae",
+      "commonNames": [
+        "Sanguinaria Norteamericana",
+        "Sanguinaria canadensis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "106354 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Sanguinaria Norteamericana (Sanguinaria canadensis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1862384/medium.jpg",
+      "imageCredit": "(c) Haley Selen, some rights reserved (CC BY-NC), uploaded by Haley Selen",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51044",
+      "inatTaxonId": 51044,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56099",
+      "slug": "ajuga-reptans",
+      "scientificName": "Ajuga reptans",
+      "family": "Plantae",
+      "commonNames": [
+        "Consuelda media",
+        "Ajuga reptans"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "105573 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Consuelda media (Ajuga reptans) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28863996/medium.jpeg",
+      "imageCredit": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY), uploaded by Dr. Nasser Halaweh",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56099",
+      "inatTaxonId": 56099,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-50333",
+      "slug": "lantana-camara",
+      "scientificName": "Lantana camara",
+      "family": "Plantae",
+      "commonNames": [
+        "Cinco negritos",
+        "Lantana camara"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "105450 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Cinco negritos (Lantana camara) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/18321647/medium.jpeg",
+      "imageCredit": "(c) Efren E. Garcia Villalvazo, all rights reserved, uploaded by Efren E. Garcia Villalvazo",
+      "referenceUrl": "https://www.inaturalist.org/taxa/50333",
+      "inatTaxonId": 50333,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56121",
+      "slug": "capsella-bursa-pastoris",
+      "scientificName": "Capsella bursa-pastoris",
+      "family": "Plantae",
+      "commonNames": [
+        "bolsa de pastor",
+        "Capsella bursa-pastoris"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "104390 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "bolsa de pastor (Capsella bursa-pastoris) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23130/medium.jpg",
+      "imageCredit": "(c) JosÃ© MarÃ­a Escolano, some rights reserved (CC BY-NC-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56121",
+      "inatTaxonId": 56121,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-63371",
+      "slug": "rumex-obtusifolius",
+      "scientificName": "Rumex obtusifolius",
+      "family": "Plantae",
+      "commonNames": [
+        "Lengua de vaca",
+        "Rumex obtusifolius"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "104108 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Lengua de vaca (Rumex obtusifolius) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5084024/medium.jpg",
+      "imageCredit": "(c) Andreas Rockstein, some rights reserved (CC BY-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/63371",
+      "inatTaxonId": 63371,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-54835",
+      "slug": "prunus-virginiana",
+      "scientificName": "Prunus virginiana",
+      "family": "Plantae",
+      "commonNames": [
+        "cerezo de Virginia",
+        "Prunus virginiana"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "103843 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "cerezo de Virginia (Prunus virginiana) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282563/medium.jpg",
+      "imageCredit": "(c) Dan Mullen, some rights reserved (CC BY-NC-ND)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/54835",
+      "inatTaxonId": 54835,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55969",
+      "slug": "viburnum-opulus",
+      "scientificName": "Viburnum opulus",
+      "family": "Plantae",
+      "commonNames": [
+        "mundillo",
+        "Viburnum opulus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "103667 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "mundillo (Viburnum opulus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/600790807/medium.jpg",
+      "imageCredit": "(c) christian_heintzen, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55969",
+      "inatTaxonId": 55969,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53324",
+      "slug": "vicia-sativa",
+      "scientificName": "Vicia sativa",
+      "family": "Plantae",
+      "commonNames": [
+        "Algarrobilla",
+        "Vicia sativa"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "103421 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Algarrobilla (Vicia sativa) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/281444164/medium.jpg",
+      "imageCredit": "(c) Alenka Mihoric, some rights reserved (CC BY-NC), uploaded by Alenka Mihoric",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53324",
+      "inatTaxonId": 53324,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-49662",
+      "slug": "platanus-occidentalis",
+      "scientificName": "Platanus occidentalis",
+      "family": "Plantae",
+      "commonNames": [
+        "Sicómoro Americano",
+        "Platanus occidentalis"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "102591 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Sicómoro Americano (Platanus occidentalis) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204738082/medium.jpg",
+      "imageCredit": "no rights reserved, uploaded by Andy Wilson",
+      "referenceUrl": "https://www.inaturalist.org/taxa/49662",
+      "inatTaxonId": 49662,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-914922",
+      "slug": "reynoutria-japonica",
+      "scientificName": "Reynoutria japonica",
+      "family": "Plantae",
+      "commonNames": [
+        "Hierba nudosa japonesa",
+        "Reynoutria japonica"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "101231 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Hierba nudosa japonesa (Reynoutria japonica) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74418856/medium.jpg",
+      "imageCredit": "AnRo0002, no known copyright restrictions (public domain)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/914922",
+      "inatTaxonId": 914922,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-82342",
+      "slug": "lonicera-maackii",
+      "scientificName": "Lonicera maackii",
+      "family": "Plantae",
+      "commonNames": [
+        "Madreselva de Maack",
+        "Lonicera maackii"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "100346 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Madreselva de Maack (Lonicera maackii) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277949422/medium.jpg",
+      "imageCredit": "(c) Andrew Conboy, some rights reserved (CC BY), uploaded by Andrew Conboy",
+      "referenceUrl": "https://www.inaturalist.org/taxa/82342",
+      "inatTaxonId": 82342,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-1095846",
+      "slug": "bidens-alba",
+      "scientificName": "Bidens alba",
+      "family": "Plantae",
+      "commonNames": [
+        "aceitilla blanca",
+        "Bidens alba"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "99898 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "aceitilla blanca (Bidens alba) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/86500140/medium.jpeg",
+      "imageCredit": "no rights reserved, uploaded by 葉子",
+      "referenceUrl": "https://www.inaturalist.org/taxa/1095846",
+      "inatTaxonId": 1095846,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-124544",
+      "slug": "anthriscus-sylvestris",
+      "scientificName": "Anthriscus sylvestris",
+      "family": "Plantae",
+      "commonNames": [
+        "Perifollo verde",
+        "Anthriscus sylvestris"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "99624 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Perifollo verde (Anthriscus sylvestris) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285880003/medium.jpg",
+      "imageCredit": "(c) Antti Henttonen, some rights reserved (CC BY-NC), uploaded by Antti Henttonen",
+      "referenceUrl": "https://www.inaturalist.org/taxa/124544",
+      "inatTaxonId": 124544,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-55844",
+      "slug": "vinca-minor",
+      "scientificName": "Vinca minor",
+      "family": "Plantae",
+      "commonNames": [
+        "brusela",
+        "Vinca minor"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "99459 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "brusela (Vinca minor) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/623147456/medium.jpg",
+      "imageCredit": "(c) Miroslav Marić, some rights reserved (CC BY-NC), uploaded by Miroslav Marić",
+      "referenceUrl": "https://www.inaturalist.org/taxa/55844",
+      "inatTaxonId": 55844,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-58907",
+      "slug": "melilotus-albus",
+      "scientificName": "Melilotus albus",
+      "family": "Plantae",
+      "commonNames": [
+        "meliloto blanco",
+        "Melilotus albus"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "98923 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "meliloto blanco (Melilotus albus) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88013456/medium.jpg",
+      "imageCredit": "(c) Sarah Gregg, some rights reserved (CC BY-NC-SA), uploaded by Sarah Gregg",
+      "referenceUrl": "https://www.inaturalist.org/taxa/58907",
+      "inatTaxonId": 58907,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-765394",
+      "slug": "sambucus-nigra",
+      "scientificName": "Sambucus nigra",
+      "family": "Plantae",
+      "commonNames": [
+        "saúco negro",
+        "Sambucus nigra"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "98614 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "saúco negro (Sambucus nigra) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39872800/medium.jpeg",
+      "imageCredit": "(c) Attila Oláh, some rights reserved (CC BY), uploaded by Attila Oláh",
+      "referenceUrl": "https://www.inaturalist.org/taxa/765394",
+      "inatTaxonId": 765394,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-57056",
+      "slug": "medicago-lupulina",
+      "scientificName": "Medicago lupulina",
+      "family": "Plantae",
+      "commonNames": [
+        "carretilla",
+        "Medicago lupulina"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "98567 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "carretilla (Medicago lupulina) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/491891286/medium.jpeg",
+      "imageCredit": "(c) April Young, all rights reserved, uploaded by April Young",
+      "referenceUrl": "https://www.inaturalist.org/taxa/57056",
+      "inatTaxonId": 57056,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53587",
+      "slug": "ambrosia-artemisiifolia",
+      "scientificName": "Ambrosia artemisiifolia",
+      "family": "Plantae",
+      "commonNames": [
+        "altamisa",
+        "Ambrosia artemisiifolia"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "98465 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "altamisa (Ambrosia artemisiifolia) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/382193593/medium.jpeg",
+      "imageCredit": "(c) \nQwert1234, some rights reserved (CC BY-SA)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53587",
+      "inatTaxonId": 53587,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-53387",
+      "slug": "cornus-sericea",
+      "scientificName": "Cornus sericea",
+      "family": "Plantae",
+      "commonNames": [
+        "Cornejo colorado de arroyo",
+        "Cornus sericea"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "97908 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Cornejo colorado de arroyo (Cornus sericea) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/16633753/medium.jpg",
+      "imageCredit": "(c) adrianakolev, all rights reserved",
+      "referenceUrl": "https://www.inaturalist.org/taxa/53387",
+      "inatTaxonId": 53387,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-51741",
+      "slug": "aegopodium-podagraria",
+      "scientificName": "Aegopodium podagraria",
+      "family": "Plantae",
+      "commonNames": [
+        "Goutweed",
+        "Aegopodium podagraria"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "97631 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Goutweed (Aegopodium podagraria) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://static.inaturalist.org/photos/229844810/medium.jpeg",
+      "imageCredit": "(c) Chris Dale, all rights reserved, uploaded by Chris Dale",
+      "referenceUrl": "https://www.inaturalist.org/taxa/51741",
+      "inatTaxonId": 51741,
+      "sourcePack": "quindio-inaturalist"
+    },
+    {
+      "id": "inat-56224",
+      "slug": "caltha-palustris",
+      "scientificName": "Caltha palustris",
+      "family": "Plantae",
+      "commonNames": [
+        "Centella palustre",
+        "Caltha palustris"
+      ],
+      "regionalSynonyms": [],
+      "regions": [
+        "Andina"
+      ],
+      "departments": [
+        "Quindío"
+      ],
+      "native": true,
+      "endemic": false,
+      "conservationStatus": "NE",
+      "elevationMinM": 1000,
+      "elevationMaxM": 3200,
+      "habit": "hierba",
+      "leafShape": "simple",
+      "flowerColor": [
+        "variable"
+      ],
+      "flowerColorsNormalized": [
+        "amarillo"
+      ],
+      "keyTraits": [
+        "Observada en Quindío (iNaturalist)",
+        "96221 observaciones en plataforma",
+        "Rango: species"
+      ],
+      "similarSpeciesSlugs": [],
+      "description": "Centella palustre (Caltha palustris) es una especie de planta con flor registrada en Quindío, Colombia en iNaturalist. Usa la foto de referencia y confirma con la guía/experto.",
+      "usesNotes": "Datos de referencia generados automáticamente para catálogo local.",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/324010734/medium.jpeg",
+      "imageCredit": "(c) eeyipes, some rights reserved (CC BY-NC)",
+      "referenceUrl": "https://www.inaturalist.org/taxa/56224",
+      "inatTaxonId": 56224,
+      "sourcePack": "quindio-inaturalist"
+    }
+  ]
+}

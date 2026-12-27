@@ -1,7 +1,8 @@
 import type { Plant } from '@/lib/types';
+import quindioPack from './quindio-pack.json';
 
-// Catálogo local (pack Colombia) - SOLO FLORES de flora colombiana (MVP offline-first)
-export const seedPlants: Plant[] = [
+// Curadas manualmente (prioridad) - flores representativas Quindío/Colombia
+const curated: Plant[] = [
   {
     id: 'cattleya-trianae', slug: 'orquidea-cattleya-trianae', scientificName: 'Cattleya trianae', family: 'Orchidaceae',
     commonNames: ['Flor de Mayo', 'Lirio de mayo'], regionalSynonyms: ['Mayito'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Huila','Tolima'],
@@ -12,39 +13,6 @@ export const seedPlants: Plant[] = [
     description: 'Flor nacional de Colombia. Orquídea epífita de bosques húmedos andinos, muy apreciada por su tamaño y fragancia.',
     usesNotes: 'Ornamental; comercio regulado (CITES).', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cattleya_trianae.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Cattleya_trianae', gbifKey: 2800938
-  },
-  {
-    id: 'cattleya-schroederae', slug: 'cattleya-schroederae', scientificName: 'Cattleya schroederae', family: 'Orchidaceae',
-    commonNames: ['Orquídea de Pascua', 'Cattleya rosada'], regionalSynonyms: ['Flor de Pascua'], regions: ['Andina'], departments: ['Cundinamarca','Boyacá','Santander'],
-    native: true, endemic: true, conservationStatus: 'EN', elevationMinM: 1200, elevationMaxM: 1800, habit: 'epífita', leafShape: 'simple',
-    flowerColor: ['rosado pálido', 'lila'], flowerColorsNormalized: ['rosado', 'morado'],
-    keyTraits: ['Pétalos rosados suaves', 'Labelo rizado con amarillo', 'Florece cerca de Semana Santa'],
-    similarSpeciesSlugs: ['orquidea-cattleya-trianae', 'masdevallia-coccinea'],
-    description: 'Orquídea endémica de la Cordillera Oriental. Sus flores perfumadas aparecen en temporada de Pascua.',
-    usesNotes: 'Ornamental; comercio regulado.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cattleya_schroederae_-_Flickr_-_Edwin_Montes.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Cattleya_schroederae', gbifKey: 2800975
-  },
-  {
-    id: 'heliconia-rostrata', slug: 'heliconia', scientificName: 'Heliconia rostrata', family: 'Heliconiaceae',
-    commonNames: ['Heliconia', 'Patujú', 'Platanillo'], regionalSynonyms: ['Pinza de langosta'], regions: ['Andina', 'Amazónica', 'Pacífica'], departments: ['Quindío','Risaralda','Chocó','Putumayo','Caquetá','Antioquia','Valle del Cauca'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1800, habit: 'hierba', leafShape: 'simple',
-    flowerColor: ['rojo', 'amarillo'], flowerColorsNormalized: ['rojo', 'amarillo'],
-    keyTraits: ['Brácteas rojas colgantes en forma de pico', 'Inflorescencia péndula', 'Atrae colibríes'],
-    similarSpeciesSlugs: ['heliconia-orthotricha', 'brownea-grandiceps'],
-    description: 'Planta tropical de zonas húmedas con brácteas colgantes muy vistosas. Sus flores atraen colibríes.',
-    usesNotes: 'Ornamental en floristería tropical.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Heliconia_rostrata1.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Heliconia_rostrata', gbifKey: 2760961
-  },
-  {
-    id: 'heliconia-orthotricha', slug: 'heliconia-orthotricha', scientificName: 'Heliconia orthotricha', family: 'Heliconiaceae',
-    commonNames: ['Heliconia fucsia', 'Platanillo rojo'], regionalSynonyms: ['Pico de loro'], regions: ['Andina', 'Pacífica', 'Amazónica'], departments: ['Quindío','Risaralda','Valle del Cauca','Chocó','Nariño','Putumayo'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1500, habit: 'hierba', leafShape: 'simple',
-    flowerColor: ['rojo', 'verde'], flowerColorsNormalized: ['rojo', 'verde'],
-    keyTraits: ['Brácteas erectas rojas con borde verde', 'Inflorescencia vertical', 'Hojas tipo platanillo'],
-    similarSpeciesSlugs: ['heliconia', 'costus-lasius'],
-    description: 'Heliconia de inflorescencia erecta, común en zonas húmedas tropicales de Colombia.',
-    usesNotes: 'Ornamental.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Heliconia_orthotricha_(inflorescense).jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Heliconia_orthotricha', gbifKey: 2760712
   },
   {
     id: 'brugmansia-aurea', slug: 'borrachero', scientificName: 'Brugmansia aurea', family: 'Solanaceae',
@@ -65,108 +33,38 @@ export const seedPlants: Plant[] = [
     native: true, endemic: true, conservationStatus: 'VU', elevationMinM: 1800, elevationMaxM: 2700, habit: 'bejuco', leafShape: 'simple',
     flowerColor: ['rojo', 'rosado'], flowerColorsNormalized: ['rojo', 'rosado'],
     keyTraits: ['Flor tubular roja colgante', 'Trepadora con zarcillos', 'Flor de forma alargada'],
-    similarSpeciesSlugs: ['brownea-grandiceps', 'heliconia'],
+    similarSpeciesSlugs: ['bomarea'],
     description: 'Passiflora endémica de los Andes colombianos, de flores rojas tubulares colgantes muy ornamentales.',
     usesNotes: 'Ornamental; relacionada con frutas de pasifloras.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Passiflora_antioquiensis_-_D7-11-4710.jpg?width=960',
     imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Passiflora_antioquiensis', gbifKey: 2874202
-  },
-  {
-    id: 'brownea-grandiceps', slug: 'rosa-de-monte', scientificName: 'Brownea grandiceps', family: 'Fabaceae',
-    commonNames: ['Rosa de monte', 'Rosa de Venezuela'], regionalSynonyms: ['Clavellino'], regions: ['Andina', 'Caribe', 'Amazónica'], departments: ['Quindío','Antioquia','Cundinamarca','Meta','Santander'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1500, habit: 'árbol', leafShape: 'compuesta',
-    flowerColor: ['rojo', 'rosado'], flowerColorsNormalized: ['rojo', 'rosado'],
-    keyTraits: ['Inflorescencia globosa roja intensa', 'Hojas compuestas colgantes jóvenes', 'Árbol ornamental'],
-    similarSpeciesSlugs: ['curuba-antioquena', 'heliconia'],
-    description: 'Árbol ornamental tropical con inflorescencias grandes en forma de pompón rojo/rosado.',
-    usesNotes: 'Ornamental en parques y jardines.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brownea_grandiceps.JPG?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Brownea_grandiceps', gbifKey: 2976245
-  },
-  {
-    id: 'odontoglossum-luteopurpureum', slug: 'odontoglossum-luteopurpureum', scientificName: 'Odontoglossum luteopurpureum', family: 'Orchidaceae',
-    commonNames: ['Orquídea odontogloso', 'Lluvia de oro café'], regionalSynonyms: ['Odontogloso'], regions: ['Andina'], departments: ['Cundinamarca', 'Boyacá', 'Santander', 'Norte de Santander'],
-    native: true, endemic: true, conservationStatus: 'EN', elevationMinM: 1800, elevationMaxM: 2800, habit: 'epífita', leafShape: 'simple',
-    flowerColor: ['amarillo', 'marrón', 'morado'], flowerColorsNormalized: ['amarillo', 'morado'],
-    keyTraits: ['Flores con pétalos ondulados amarillo y café', 'Racimo con muchas flores', 'Orquídea de bosque de niebla'],
-    similarSpeciesSlugs: ['orquidea-cattleya-trianae', 'cattleya-schroederae'],
-    description: 'Orquídea endémica de bosque altoandino, muy valorada por sus flores grandes y patrones de color.',
-    usesNotes: 'Ornamental; comercio regulado.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Odontoglossum_luteopurpureum_(as_Odontoglossum_radiatum)_-_pl._12_-_Bateman,_Monogr._Odont.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (Public Domain)', referenceUrl: 'https://en.wikipedia.org/wiki/Oncidium_luteopurpureum', gbifKey: 2814010
-  },
-  {
-    id: 'masdevallia-coccinea', slug: 'masdevallia-coccinea', scientificName: 'Masdevallia coccinea', family: 'Orchidaceae',
-    commonNames: ['Bandera española', 'Masdevallia roja'], regionalSynonyms: ['Flor de mayo roja'], regions: ['Andina'], departments: ['Cundinamarca', 'Boyacá', 'Santander'],
-    native: true, endemic: true, conservationStatus: 'EN', elevationMinM: 2400, elevationMaxM: 3000, habit: 'epífita', leafShape: 'simple',
-    flowerColor: ['rojo', 'rosado', 'morado'], flowerColorsNormalized: ['rojo', 'rosado', 'morado'],
-    keyTraits: ['Flor triangular con sépalos largos en punta', 'Color rojo intenso', 'Pequeña, de bosque de niebla'],
-    similarSpeciesSlugs: ['cattleya-schroederae', 'odontoglossum-luteopurpureum'],
-    description: 'Orquídea altoandina endémica, famosa por su flor roja en forma triangular con colas largas.',
-    usesNotes: 'Ornamental; vulnerable por recolección.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Masdevallia_coccinea_-_Flickr_003.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Masdevallia_coccinea', gbifKey: 2818321
-  },
-  {
-    id: 'epidendrum-ibaguense', slug: 'epidendrum-ibaguense', scientificName: 'Epidendrum ibaguense', family: 'Orchidaceae',
-    commonNames: ['Fiery Reed Orchid', 'Orquídea de Ibagué'], regionalSynonyms: ['Crucifijo'], regions: ['Andina', 'Orinoquía'], departments: ['Quindío','Tolima','Meta','Cundinamarca','Huila'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 500, elevationMaxM: 2000, habit: 'hierba', leafShape: 'simple',
-    flowerColor: ['naranja', 'rojo', 'amarillo'], flowerColorsNormalized: ['naranja', 'rojo', 'amarillo'],
-    keyTraits: ['Racimo de florecitas naranjas/rojas', 'Tallos tipo caña', 'Crece terrestre o sobre rocas'],
-    similarSpeciesSlugs: ['masdevallia-coccinea', 'dahlia-imperialis'],
-    description: 'Orquídea terrestre/litófita de colores cálidos, común en taludes y áreas abiertas andinas.',
-    usesNotes: 'Ornamental de jardín.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Epidendrum_ibaguense_kz1.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Epidendrum_ibaguense', gbifKey: 5320809
-  },
-  {
-    id: 'dahlia-imperialis', slug: 'dalia-arborea', scientificName: 'Dahlia imperialis', family: 'Asteraceae',
-    commonNames: ['Dalia arbórea', 'Dalia de árbol'], regionalSynonyms: ['Catalina'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Boyacá','Antioquia','Nariño'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 1500, elevationMaxM: 3000, habit: 'arbusto', leafShape: 'compuesta',
-    flowerColor: ['rosado', 'morado', 'blanco'], flowerColorsNormalized: ['rosado', 'morado', 'blanco'],
-    keyTraits: ['Flores grandes tipo margarita colgantes', 'Planta alta (hasta 4 m)', 'Tallos huecos tipo bambú'],
-    similarSpeciesSlugs: ['borrachero', 'epidendrum-ibaguense'],
-    description: 'Dalia de gran porte que florece en épocas secas en la zona andina, con flores vistosas colgantes.',
-    usesNotes: 'Ornamental tradicional en cercas vivas.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dahlia_imperialis_(Flower).jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Dahlia_imperialis', gbifKey: 3092957
-  },
-  {
-    id: 'costus-lasius', slug: 'cana-agria', scientificName: 'Costus lasius', family: 'Costaceae',
-    commonNames: ['Caña agria', 'Cañagria'], regionalSynonyms: ['Caña de mico'], regions: ['Andina', 'Caribe', 'Pacífica'], departments: ['Quindío','Risaralda','Antioquia','Chocó','Santander','Bolívar'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1800, habit: 'hierba', leafShape: 'simple',
-    flowerColor: ['rojo', 'amarillo', 'naranja'], flowerColorsNormalized: ['rojo', 'amarillo', 'naranja'],
-    keyTraits: ['Inflorescencia en cono/brácteas rojas o amarillas', 'Tallo en espiral', 'Hojas dispuestas en espiral'],
-    similarSpeciesSlugs: ['heliconia-orthotricha', 'heliconia'],
-    description: 'Hierba tropical de tallo espiralado con inflorescencias cónicas coloridas, común en bordes húmedos.',
-    usesNotes: 'Ornamental; usos tradicionales locales.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Costus_scaber.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Costus_lasius', gbifKey: 2757022
-  },
-  {
-    id: 'anthurium-andraeanum', slug: 'anturio', scientificName: 'Anthurium andraeanum', family: 'Araceae',
-    commonNames: ['Anturio', 'Anturio rojo'], regionalSynonyms: ['Corazón'], regions: ['Andina', 'Pacífica'], departments: ['Quindío','Risaralda','Chocó','Valle del Cauca','Cundinamarca'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1500, habit: 'hierba', leafShape: 'cordada',
-    flowerColor: ['rojo', 'rosado', 'blanco'], flowerColorsNormalized: ['rojo', 'rosado', 'blanco'],
-    keyTraits: ['Espata brillante en forma de corazón', 'Espádice central amarillo', 'Hojas acorazonadas'],
-    similarSpeciesSlugs: ['brownea-grandiceps', 'heliconia'],
-    description: 'Planta de sotobosque húmedo con espata cerosa muy vistosa. Ampliamente cultivada en Colombia.',
-    usesNotes: 'Ornamental; importante en floricultura de exportación.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Anthurium_andraeanum2.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Anthurium_andraeanum', gbifKey: 2872744
-  },
-  {
-    id: 'bomarea-multiflora', slug: 'bomarea', scientificName: 'Bomarea multiflora', family: 'Alstroemeriaceae',
-    commonNames: ['Bomarea', 'Clavelito de monte'], regionalSynonyms: ['Azucena de monte'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Boyacá','Antioquia','Nariño'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 2000, elevationMaxM: 3600, habit: 'bejuco', leafShape: 'simple',
-    flowerColor: ['rojo', 'naranja', 'amarillo'], flowerColorsNormalized: ['rojo', 'naranja', 'amarillo'],
-    keyTraits: ['Racimo colgante de flores tubulares', 'Puntas de pétalos verdes', 'Trepadora de páramo/bosque alto'],
-    similarSpeciesSlugs: ['curuba-antioquena', 'dalia-arborea'],
-    description: 'Bejuco andino de flores tubulares colgantes en tonos cálidos, común en bordes de bosque y páramo.',
-    usesNotes: 'Ornamental; visitada por colibríes.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bomarea_multiflora_(14601783162).jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Bomarea_multiflora', gbifKey: 2753920
-  },
-  {
-    id: 'sobralia-decora', slug: 'sobralia', scientificName: 'Sobralia decora', family: 'Orchidaceae',
-    commonNames: ['Sobralia', 'Orquídea de caña'], regionalSynonyms: ['Flor de un día'], regions: ['Andina', 'Pacífica'], departments: ['Quindío','Risaralda','Chocó','Valle del Cauca','Antioquia','Caldas'],
-    native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1800, habit: 'hierba', leafShape: 'simple',
-    flowerColor: ['rosado', 'morado', 'blanco'], flowerColorsNormalized: ['rosado', 'morado', 'blanco'],
-    keyTraits: ['Flor grande tipo Cattleya pero efímera', 'Tallos altos tipo caña', 'Crece terrestre en taludes húmedos'],
-    similarSpeciesSlugs: ['orquidea-cattleya-trianae', 'epidendrum-ibaguense'],
-    description: 'Orquídea terrestre de tallos largos y flores grandes y delicadas que suelen durar poco tiempo.',
-    usesNotes: 'Ornamental.', imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sobralia_decora_-_Tapanti_region_of_Costa_Rica.jpg?width=960',
-    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://en.wikipedia.org/wiki/Sobralia_decora', gbifKey: 2812098
   }
 ];
+
+function normalizeName(s: string) {
+  return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+}
+
+const packItems = ((quindioPack as any).items || []) as Plant[];
+
+// Merge: curadas primero, luego pack (sin duplicados por nombre científico)
+const seen = new Set<string>();
+const merged: Plant[] = [];
+for (const p of [...curated, ...packItems]) {
+  const key = normalizeName(p.scientificName);
+  if (!key || seen.has(key)) continue;
+  // basic sanity
+  if (!p.commonNames || p.commonNames.length === 0) p.commonNames = [p.scientificName];
+  if (!p.regions || p.regions.length === 0) p.regions = ['Andina'];
+  if (!p.departments || p.departments.length === 0) p.departments = ['Quindío'];
+  if (!p.imageUrl) continue;
+  seen.add(key);
+  merged.push(p);
+}
+
+export const seedPlants: Plant[] = merged;
+export const quindioPackMeta = {
+  generatedAt: (quindioPack as any).generatedAt,
+  source: (quindioPack as any).source,
+  place: (quindioPack as any).place,
+  count: merged.length,
+};
