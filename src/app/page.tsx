@@ -34,18 +34,18 @@ export default function HomePage() {
     <div className="space-y-8">
       <section className="rounded-3xl bg-gradient-to-br from-forest-700 via-forest-600 to-forest-800 px-6 py-8 text-white shadow-soft sm:px-10 sm:py-10">
         <p className="mb-2 inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-          Hecho para campo en Colombia
+          Flores de Colombia · offline-first
         </p>
         <h1 className="max-w-2xl text-3xl font-extrabold leading-tight sm:text-4xl">
-          Identifica plantas colombianas, incluso cuando la señal es débil.
+          Identifica flores colombianas, primero en tu dispositivo.
         </h1>
         <p className="mt-3 max-w-2xl text-base text-forest-50/90 sm:text-lg">
-          FloraCO te ayuda a reconocer flora de Colombia con foto o con una guía paso a paso, y guarda tus avistamientos en una bitácora personal.
+          FloraCO usa un modelo local en el navegador y un catálogo local de flores de Colombia. Solo consulta un proveedor externo si no encuentra una coincidencia confiable.
         </p>
         <div className="mt-5 flex flex-wrap gap-3 text-sm text-forest-50/90">
           <span className="rounded-full bg-white/10 px-3 py-1">🌎 6 regiones naturales</span>
-          <span className="rounded-full bg-white/10 px-3 py-1">🌱 {seedPlants.length} plantas semilla</span>
-          <span className="rounded-full bg-white/10 px-3 py-1">📶 Funciona con caché offline</span>
+          <span className="rounded-full bg-white/10 px-3 py-1">🌸 {seedPlants.length} flores en catálogo local</span>
+          <span className="rounded-full bg-white/10 px-3 py-1">📶 Modelo local + fallback externo</span>
         </div>
       </section>
 
