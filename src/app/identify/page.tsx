@@ -126,6 +126,7 @@ export default function IdentifyPage() {
       ];
 
       // 2) FALLBACK EXTERNO solo si no se encuentra/confianza baja
+      let externalUsed = false;
       if (shouldFallbackToExternal(candidates)) {
         setStatus('No hubo coincidencia local confiable. Consultando proveedor externo como respaldo...');
         try {
@@ -138,12 +139,17 @@ export default function IdentifyPage() {
           if (res.ok && data?.candidates?.length) {
             const ext = data as IdentifyResponse;
             // merge: keep local first, append external not duplicated
-            const seen = new Set(candidates.map((c) => c.scientificName.toLowerCase()));
-            for (const c of ext.candidates) {
-              if (!seen.has(c.scientificName.toLowerCase())) candidates.push(c);
+            const seen = new Set(candidates.map((c) => (c.scientificName || '').toLowerCase()));
+            for (const c of ext.candidates || []) {
+              const key = (c.scientificName || '').toLowerCase();
+              if (!key || !seen.has(key)) {
+                candidates.push(c);
+                if (key) seen.add(key);
+              }
             }
             warnings.push('Se usó proveedor externo como respaldo porque no hubo coincidencia local confiable.');
             if (ext.warnings?.length) warnings.push(...ext.warnings);
+            externalUsed = true;
             setUsedExternal(true);
           } else {
             warnings.push('No se pudo obtener respaldo externo; se muestran resultados locales.');
@@ -155,7 +161,7 @@ export default function IdentifyPage() {
         warnings.push('Coincidencia encontrada en la BD local del dispositivo. No se usó proveedor externo.');
       }
 
-      setResult({ provider: usedExternal ? 'local+externo' : 'local-offline', candidates: candidates.slice(0, 6), warnings, usedMock: false });
+      setResult({ provider: externalUsed ? 'local+externo' : 'local-offline', candidates: candidates.slice(0, 6), warnings, usedMock: false });
       setStatus(null);
     } catch (e: any) {
       setError(e?.message || 'No se pudo identificar la flor.');

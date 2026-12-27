@@ -4,7 +4,7 @@ import type { Plant } from '@/lib/types';
 export const seedPlants: Plant[] = [
   {
     id: 'cattleya-trianae', slug: 'orquidea-cattleya-trianae', scientificName: 'Cattleya trianae', family: 'Orchidaceae',
-    commonNames: ['Flor de Mayo', 'Lirio de mayo'], regionalSynonyms: ['Mayito'], regions: ['Andina'], departments: ['Cundinamarca', 'Huila', 'Tolima'],
+    commonNames: ['Flor de Mayo', 'Lirio de mayo'], regionalSynonyms: ['Mayito'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Huila','Tolima'],
     native: true, endemic: true, conservationStatus: 'EN', elevationMinM: 1000, elevationMaxM: 2000, habit: 'epífita', leafShape: 'simple',
     flowerColor: ['rosado', 'morado', 'amarillo en labelo'], flowerColorsNormalized: ['rosado', 'morado'],
     keyTraits: ['Flor grande y fragante', 'Labelo vistoso con centro amarillo', 'Epífita en árboles'],
@@ -15,7 +15,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'cattleya-schroederae', slug: 'cattleya-schroederae', scientificName: 'Cattleya schroederae', family: 'Orchidaceae',
-    commonNames: ['Orquídea de Pascua', 'Cattleya rosada'], regionalSynonyms: ['Flor de Pascua'], regions: ['Andina'], departments: ['Cundinamarca', 'Boyacá', 'Santander'],
+    commonNames: ['Orquídea de Pascua', 'Cattleya rosada'], regionalSynonyms: ['Flor de Pascua'], regions: ['Andina'], departments: ['Cundinamarca','Boyacá','Santander'],
     native: true, endemic: true, conservationStatus: 'EN', elevationMinM: 1200, elevationMaxM: 1800, habit: 'epífita', leafShape: 'simple',
     flowerColor: ['rosado pálido', 'lila'], flowerColorsNormalized: ['rosado', 'morado'],
     keyTraits: ['Pétalos rosados suaves', 'Labelo rizado con amarillo', 'Florece cerca de Semana Santa'],
@@ -26,7 +26,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'heliconia-rostrata', slug: 'heliconia', scientificName: 'Heliconia rostrata', family: 'Heliconiaceae',
-    commonNames: ['Heliconia', 'Patujú', 'Platanillo'], regionalSynonyms: ['Pinza de langosta'], regions: ['Andina', 'Amazónica', 'Pacífica'], departments: ['Chocó', 'Putumayo', 'Caquetá', 'Antioquia', 'Valle del Cauca'],
+    commonNames: ['Heliconia', 'Patujú', 'Platanillo'], regionalSynonyms: ['Pinza de langosta'], regions: ['Andina', 'Amazónica', 'Pacífica'], departments: ['Quindío','Risaralda','Chocó','Putumayo','Caquetá','Antioquia','Valle del Cauca'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1800, habit: 'hierba', leafShape: 'simple',
     flowerColor: ['rojo', 'amarillo'], flowerColorsNormalized: ['rojo', 'amarillo'],
     keyTraits: ['Brácteas rojas colgantes en forma de pico', 'Inflorescencia péndula', 'Atrae colibríes'],
@@ -37,7 +37,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'heliconia-orthotricha', slug: 'heliconia-orthotricha', scientificName: 'Heliconia orthotricha', family: 'Heliconiaceae',
-    commonNames: ['Heliconia fucsia', 'Platanillo rojo'], regionalSynonyms: ['Pico de loro'], regions: ['Andina', 'Pacífica', 'Amazónica'], departments: ['Valle del Cauca', 'Chocó', 'Nariño', 'Putumayo'],
+    commonNames: ['Heliconia fucsia', 'Platanillo rojo'], regionalSynonyms: ['Pico de loro'], regions: ['Andina', 'Pacífica', 'Amazónica'], departments: ['Quindío','Risaralda','Valle del Cauca','Chocó','Nariño','Putumayo'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1500, habit: 'hierba', leafShape: 'simple',
     flowerColor: ['rojo', 'verde'], flowerColorsNormalized: ['rojo', 'verde'],
     keyTraits: ['Brácteas erectas rojas con borde verde', 'Inflorescencia vertical', 'Hojas tipo platanillo'],
@@ -48,7 +48,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'brugmansia-aurea', slug: 'borrachero', scientificName: 'Brugmansia aurea', family: 'Solanaceae',
-    commonNames: ['Borrachero', 'Floripondio'], regionalSynonyms: ['Trompeta de ángel'], regions: ['Andina'], departments: ['Cundinamarca', 'Antioquia', 'Nariño', 'Valle del Cauca'],
+    commonNames: ['Borrachero', 'Floripondio'], regionalSynonyms: ['Trompeta de ángel'], regions: ['Andina'], departments: ['Quindío','Risaralda','Cundinamarca','Antioquia','Nariño','Valle del Cauca'],
     native: true, endemic: false, conservationStatus: 'EW', elevationMinM: 1500, elevationMaxM: 3000, habit: 'arbusto', leafShape: 'simple',
     flowerColor: ['amarillo', 'blanco'], flowerColorsNormalized: ['amarillo', 'blanco'],
     keyTraits: ['Flores grandes colgantes en trompeta', 'Aroma intenso nocturno', 'Arbusto leñoso'],
@@ -61,7 +61,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'passiflora-antioquiensis', slug: 'curuba-antioquena', scientificName: 'Passiflora antioquiensis', family: 'Passifloraceae',
-    commonNames: ['Curuba antioqueña', 'Passiflora roja'], regionalSynonyms: ['Curuba roja'], regions: ['Andina'], departments: ['Antioquia', 'Caldas', 'Quindío', 'Risaralda'],
+    commonNames: ['Curuba antioqueña', 'Passiflora roja'], regionalSynonyms: ['Curuba roja'], regions: ['Andina'], departments: ['Quindío','Risaralda','Caldas','Antioquia'],
     native: true, endemic: true, conservationStatus: 'VU', elevationMinM: 1800, elevationMaxM: 2700, habit: 'bejuco', leafShape: 'simple',
     flowerColor: ['rojo', 'rosado'], flowerColorsNormalized: ['rojo', 'rosado'],
     keyTraits: ['Flor tubular roja colgante', 'Trepadora con zarcillos', 'Flor de forma alargada'],
@@ -72,7 +72,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'brownea-grandiceps', slug: 'rosa-de-monte', scientificName: 'Brownea grandiceps', family: 'Fabaceae',
-    commonNames: ['Rosa de monte', 'Rosa de Venezuela'], regionalSynonyms: ['Clavellino'], regions: ['Andina', 'Caribe', 'Amazónica'], departments: ['Antioquia', 'Cundinamarca', 'Meta', 'Santander'],
+    commonNames: ['Rosa de monte', 'Rosa de Venezuela'], regionalSynonyms: ['Clavellino'], regions: ['Andina', 'Caribe', 'Amazónica'], departments: ['Quindío','Antioquia','Cundinamarca','Meta','Santander'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1500, habit: 'árbol', leafShape: 'compuesta',
     flowerColor: ['rojo', 'rosado'], flowerColorsNormalized: ['rojo', 'rosado'],
     keyTraits: ['Inflorescencia globosa roja intensa', 'Hojas compuestas colgantes jóvenes', 'Árbol ornamental'],
@@ -105,7 +105,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'epidendrum-ibaguense', slug: 'epidendrum-ibaguense', scientificName: 'Epidendrum ibaguense', family: 'Orchidaceae',
-    commonNames: ['Fiery Reed Orchid', 'Orquídea de Ibagué'], regionalSynonyms: ['Crucifijo'], regions: ['Andina', 'Orinoquía'], departments: ['Tolima', 'Meta', 'Cundinamarca', 'Huila'],
+    commonNames: ['Fiery Reed Orchid', 'Orquídea de Ibagué'], regionalSynonyms: ['Crucifijo'], regions: ['Andina', 'Orinoquía'], departments: ['Quindío','Tolima','Meta','Cundinamarca','Huila'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 500, elevationMaxM: 2000, habit: 'hierba', leafShape: 'simple',
     flowerColor: ['naranja', 'rojo', 'amarillo'], flowerColorsNormalized: ['naranja', 'rojo', 'amarillo'],
     keyTraits: ['Racimo de florecitas naranjas/rojas', 'Tallos tipo caña', 'Crece terrestre o sobre rocas'],
@@ -116,7 +116,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'dahlia-imperialis', slug: 'dalia-arborea', scientificName: 'Dahlia imperialis', family: 'Asteraceae',
-    commonNames: ['Dalia arbórea', 'Dalia de árbol'], regionalSynonyms: ['Catalina'], regions: ['Andina'], departments: ['Cundinamarca', 'Boyacá', 'Antioquia', 'Nariño'],
+    commonNames: ['Dalia arbórea', 'Dalia de árbol'], regionalSynonyms: ['Catalina'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Boyacá','Antioquia','Nariño'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 1500, elevationMaxM: 3000, habit: 'arbusto', leafShape: 'compuesta',
     flowerColor: ['rosado', 'morado', 'blanco'], flowerColorsNormalized: ['rosado', 'morado', 'blanco'],
     keyTraits: ['Flores grandes tipo margarita colgantes', 'Planta alta (hasta 4 m)', 'Tallos huecos tipo bambú'],
@@ -127,7 +127,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'costus-lasius', slug: 'cana-agria', scientificName: 'Costus lasius', family: 'Costaceae',
-    commonNames: ['Caña agria', 'Cañagria'], regionalSynonyms: ['Caña de mico'], regions: ['Andina', 'Caribe', 'Pacífica'], departments: ['Antioquia', 'Chocó', 'Santander', 'Bolívar'],
+    commonNames: ['Caña agria', 'Cañagria'], regionalSynonyms: ['Caña de mico'], regions: ['Andina', 'Caribe', 'Pacífica'], departments: ['Quindío','Risaralda','Antioquia','Chocó','Santander','Bolívar'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1800, habit: 'hierba', leafShape: 'simple',
     flowerColor: ['rojo', 'amarillo', 'naranja'], flowerColorsNormalized: ['rojo', 'amarillo', 'naranja'],
     keyTraits: ['Inflorescencia en cono/brácteas rojas o amarillas', 'Tallo en espiral', 'Hojas dispuestas en espiral'],
@@ -138,7 +138,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'anthurium-andraeanum', slug: 'anturio', scientificName: 'Anthurium andraeanum', family: 'Araceae',
-    commonNames: ['Anturio', 'Anturio rojo'], regionalSynonyms: ['Corazón'], regions: ['Andina', 'Pacífica'], departments: ['Chocó', 'Valle del Cauca', 'Cundinamarca'],
+    commonNames: ['Anturio', 'Anturio rojo'], regionalSynonyms: ['Corazón'], regions: ['Andina', 'Pacífica'], departments: ['Quindío','Risaralda','Chocó','Valle del Cauca','Cundinamarca'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1500, habit: 'hierba', leafShape: 'cordada',
     flowerColor: ['rojo', 'rosado', 'blanco'], flowerColorsNormalized: ['rojo', 'rosado', 'blanco'],
     keyTraits: ['Espata brillante en forma de corazón', 'Espádice central amarillo', 'Hojas acorazonadas'],
@@ -149,7 +149,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'bomarea-multiflora', slug: 'bomarea', scientificName: 'Bomarea multiflora', family: 'Alstroemeriaceae',
-    commonNames: ['Bomarea', 'Clavelito de monte'], regionalSynonyms: ['Azucena de monte'], regions: ['Andina'], departments: ['Cundinamarca', 'Boyacá', 'Antioquia', 'Nariño'],
+    commonNames: ['Bomarea', 'Clavelito de monte'], regionalSynonyms: ['Azucena de monte'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Boyacá','Antioquia','Nariño'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 2000, elevationMaxM: 3600, habit: 'bejuco', leafShape: 'simple',
     flowerColor: ['rojo', 'naranja', 'amarillo'], flowerColorsNormalized: ['rojo', 'naranja', 'amarillo'],
     keyTraits: ['Racimo colgante de flores tubulares', 'Puntas de pétalos verdes', 'Trepadora de páramo/bosque alto'],
@@ -160,7 +160,7 @@ export const seedPlants: Plant[] = [
   },
   {
     id: 'sobralia-decora', slug: 'sobralia', scientificName: 'Sobralia decora', family: 'Orchidaceae',
-    commonNames: ['Sobralia', 'Orquídea de caña'], regionalSynonyms: ['Flor de un día'], regions: ['Andina', 'Pacífica'], departments: ['Chocó', 'Valle del Cauca', 'Antioquia', 'Caldas'],
+    commonNames: ['Sobralia', 'Orquídea de caña'], regionalSynonyms: ['Flor de un día'], regions: ['Andina', 'Pacífica'], departments: ['Quindío','Risaralda','Chocó','Valle del Cauca','Antioquia','Caldas'],
     native: true, endemic: false, conservationStatus: 'LC', elevationMinM: 0, elevationMaxM: 1800, habit: 'hierba', leafShape: 'simple',
     flowerColor: ['rosado', 'morado', 'blanco'], flowerColorsNormalized: ['rosado', 'morado', 'blanco'],
     keyTraits: ['Flor grande tipo Cattleya pero efímera', 'Tallos altos tipo caña', 'Crece terrestre en taludes húmedos'],

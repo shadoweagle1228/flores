@@ -20,8 +20,8 @@ export async function loadOfflineModel() {
   return loadPromise;
 }
 
-function normalize(text: string) {
-  return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function normalize(text: string = '') {
+  return String(text || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
 const FLOWER_KEYWORDS = [
@@ -71,7 +71,10 @@ export async function classifyOffline(imageEl: HTMLImageElement): Promise<{
 }> {
   const model = await loadOfflineModel();
   const predictions = await model.classify(imageEl, 5);
-  const rawLabels = predictions.map((p: any) => ({ label: p.className, prob: p.probability }));
+  const rawLabels = (predictions || []).map((p: any) => ({
+    label: String(p?.className || p?.label || p?.displayName || 'desconocido'),
+    prob: Number(p?.probability ?? p?.score ?? 0),
+  }));
   const flowerDetected = rawLabels.some((r: { label: string; prob: number }) => isFlowerish(r.label));
 
   // Map predictions to local Colombian flower catalog

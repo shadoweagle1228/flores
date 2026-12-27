@@ -34,9 +34,9 @@ export default function ExplorePage() {
     <div className="space-y-6">
       <div>
         <p className="text-sm font-semibold text-forest-600 dark:text-forest-300">Explorador</p>
-        <h1 className="mt-1 text-2xl font-extrabold text-forest-900 dark:text-forest-50">Flores de Colombia</h1>
+        <h1 className="mt-1 text-2xl font-extrabold text-forest-900 dark:text-forest-50">Flores del Quindío y Colombia</h1>
         <p className="mt-2 text-sm text-forest-700 dark:text-forest-200">
-          Busca por nombre común, científico o departamento. Filtra por región natural, endemismo y estado de conservación. Catálogo local (solo flores).
+          Busca por nombre común, científico o departamento. Filtra por región natural, endemismo y estado de conservación. Catálogo local enfocado en flores del Quindío.
         </p>
       </div>
 
