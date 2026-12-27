@@ -29,7 +29,9 @@ export class PlantNetProvider implements PlantIdProvider {
     const blob = await fetch(req.imageBase64).then((r) => r.blob());
     const form = new FormData();
     form.append('images', blob, 'photo.jpg');
-    form.append('organs', req.organ || 'auto');
+    const organMap: Record<string, string> = { flor: 'flower', hoja: 'leaf', fruto: 'fruit', corteza: 'bark', habito: 'auto', habit: 'auto' };
+    const organ = organMap[req.organ || ''] || req.organ || 'flower';
+    form.append('organs', organ);
 
     const url = `https://my-api.plantnet.org/v2/identify/${encodeURIComponent(this.project)}?api-key=${encodeURIComponent(this.apiKey)}&lang=es`;
     const res = await fetch(url, { method: 'POST', body: form });

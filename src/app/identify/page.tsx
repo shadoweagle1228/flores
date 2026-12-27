@@ -134,7 +134,7 @@ export default function IdentifyPage() {
           const res = await fetch('/api/identify', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ imageBase64: imageDataUrl, organ: 'flor' }),
+            body: JSON.stringify({ imageBase64: imageDataUrl, organ: 'flower' }),
           });
           const data = await res.json();
           if (res.ok && data?.candidates?.length) {
@@ -181,7 +181,7 @@ export default function IdentifyPage() {
       const res = await fetch('/api/identify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ imageBase64: imageDataUrl, organ: 'flor' }),
+        body: JSON.stringify({ imageBase64: imageDataUrl, organ: 'flower' }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data?.error || 'Error en proveedor externo');
