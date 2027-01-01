@@ -4,6 +4,18 @@ import quindioPack from './quindio-pack.json';
 // Curadas manualmente (prioridad) - flores representativas Quindío/Colombia
 const curated: Plant[] = [
   {
+    id: 'andesanthus-lepidotus', slug: 'siete-cueros', scientificName: 'Andesanthus lepidotus', family: 'Melastomataceae',
+    commonNames: ['Siete cueros', 'Sietecueros', 'Flor de mayo'], regionalSynonyms: ['Tibouchina lepidota','Pleroma lepidotum','Andesanthus lepidotus'], regions: ['Andina'], departments: ['Quindío','Risaralda','Caldas','Tolima','Antioquia'],
+    native: true, endemic: false, conservationStatus: 'VU', elevationMinM: 1400, elevationMaxM: 2800, habit: 'árbol', leafShape: 'simple',
+    flowerColor: ['morado', 'rosado'], flowerColorsNormalized: ['morado', 'rosado'],
+    keyTraits: ['Flores moradas intensas', 'Árbol ornamental andino', 'Hojas ásperas con venas marcadas'],
+    similarSpeciesSlugs: ['passiflora-antioquiensis'],
+    description: 'Árbol andino emblemático del Eje Cafetero, conocido por su floración morada espectacular. Muy común en el Quindío.',
+    usesNotes: 'Ornamental y melífera.',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tibouchina_lepidota_(5).jpg?width=960',
+    imageCredit: 'Wikimedia Commons (CC BY-SA)', referenceUrl: 'https://es.wikipedia.org/wiki/Andesanthus_lepidotus', gbifKey: 10703055
+  },
+  {
     id: 'cattleya-trianae', slug: 'orquidea-cattleya-trianae', scientificName: 'Cattleya trianae', family: 'Orchidaceae',
     commonNames: ['Flor de Mayo', 'Lirio de mayo'], regionalSynonyms: ['Mayito'], regions: ['Andina'], departments: ['Quindío','Cundinamarca','Huila','Tolima'],
     native: true, endemic: true, conservationStatus: 'EN', elevationMinM: 1000, elevationMaxM: 2000, habit: 'epífita', leafShape: 'simple',

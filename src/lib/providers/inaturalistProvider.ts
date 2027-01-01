@@ -3,8 +3,15 @@ import type { PlantIdProvider } from './plantIdProvider';
 import { seedPlants } from '@/data/seed-plants';
 
 function matchSeed(scientificName: string) {
-  const norm = scientificName.toLowerCase();
-  return seedPlants.find((p) => norm.includes(p.scientificName.toLowerCase()) || p.scientificName.toLowerCase().includes(norm)) || null;
+  const norm = (scientificName || '').toLowerCase();
+  return seedPlants.find((p) => {
+    const sci = (p.scientificName || '').toLowerCase();
+    if (sci && (norm.includes(sci) || sci.includes(norm))) return true;
+    return (p.regionalSynonyms || []).some((s) => {
+      const n = s.toLowerCase();
+      return n && (norm.includes(n) || n.includes(norm));
+    });
+  }) || null;
 }
 
 export class INaturalistProvider implements PlantIdProvider {
@@ -49,7 +56,7 @@ export class INaturalistProvider implements PlantIdProvider {
         commonName: taxon.preferred_common_name || seed?.commonNames[0],
         score: Number(r.vision_score ?? r.combined_score ?? 0),
         source: 'inaturalist' as const,
-        images: (taxon.default_photo ? [{ url: taxon.default_photo.medium_url || taxon.default_photo.url, credit: taxon.default_photo.attribution }] : []),
+        images: (taxon.default_photo ? [{ url: taxon.default_photo.medium_url || taxon.default_photo.url || taxon.default_photo.square_url, credit: taxon.default_photo.attribution }] : []).filter((img: any) => !!img.url),
         referenceUrl: taxon.id ? `https://www.inaturalist.org/taxa/${taxon.id}` : seed?.referenceUrl,
         notes: seed ? undefined : 'Especie no encontrada en la base semilla local; verifica con referencias.',
       };
