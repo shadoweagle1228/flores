@@ -40,10 +40,10 @@ function ConfidenceBadge({ score }: { score: number }) {
   return <span className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${styles}`}>{formatPercent(score)} · {confidenceLabel(score)}</span>;
 }
 
-function CandidateCard({ c, rank }: { c: IdentificationCandidate; rank: number }) {
+function CandidateCard({ c, rank, selected, onSelect }: { c: IdentificationCandidate; rank: number; selected: boolean; onSelect: () => void }) {
   const plant = c.plant;
   return (
-    <div className="card overflow-hidden p-4">
+    <div className={`card overflow-hidden p-4 ${selected ? 'ring-2 ring-forest-500 border-forest-400' : ''}`}>
       <div className="flex gap-4">
         <div className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-xl bg-forest-100 dark:bg-forest-900">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -54,6 +54,7 @@ function CandidateCard({ c, rank }: { c: IdentificationCandidate; rank: number }
             <span className="text-xs font-bold text-forest-500">#{rank}</span>
             <ConfidenceBadge score={c.score} />
             <span className="chip">{c.source === 'seed' ? 'local/offline' : c.source}</span>
+            {selected && <span className="chip bg-forest-600 text-white">Seleccionada</span>}
           </div>
           <h3 className="mt-1 text-lg font-bold text-forest-900 dark:text-forest-50">{c.commonName || plant?.commonNames?.[0] || 'Candidato'}</h3>
           <p className="text-sm italic text-forest-700 dark:text-forest-300">{c.scientificName}</p>
@@ -76,6 +77,9 @@ function CandidateCard({ c, rank }: { c: IdentificationCandidate; rank: number }
       {plant?.toxicOrMedicinalWarning && <div className="mt-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-800 dark:border-red-900/60 dark:bg-red-950/30 dark:text-red-200">{plant.toxicOrMedicinalWarning}</div>}
       {c.notes && <p className="mt-2 text-xs text-forest-600 dark:text-forest-300">{c.notes}</p>}
       <div className="mt-3 flex flex-wrap gap-2">
+        <button onClick={onSelect} className={`!px-3 !py-2 text-sm rounded-xl font-semibold ${selected ? 'bg-forest-600 text-white' : 'bg-forest-100 text-forest-800 hover:bg-forest-200 dark:bg-forest-900 dark:text-forest-100'}`}>
+          {selected ? '✅ Seleccionada' : '✅ Esta es la correcta'}
+        </button>
         {plant && <Link href={`/species/${plant.slug}`} className="btn-secondary !px-3 !py-2 text-sm">Ver ficha</Link>}
         {(c.referenceUrl || plant?.referenceUrl) && <a href={c.referenceUrl || plant?.referenceUrl} target="_blank" rel="noreferrer" className="btn-secondary !px-3 !py-2 text-sm">Referencia externa ↗</a>}
       </div>
@@ -93,11 +97,12 @@ export default function IdentifyPage() {
   const [result, setResult] = useState<IdentifyResponse | null>(null);
   const [localLabels, setLocalLabels] = useState<{ label: string; prob: number }[]>([]);
   const [usedExternal, setUsedExternal] = useState(false);
+  const [selectedIndex, setSelectedIndex] = useState<number>(0);
   const imgRef = useRef<HTMLImageElement | null>(null);
 
   async function onFileChange(file?: File | null) {
     if (!file) return;
-    setError(null); setResult(null); setLocalLabels([]); setUsedExternal(false); setStatus(null);
+    setError(null); setResult(null); setLocalLabels([]); setUsedExternal(false); setStatus(null); setSelectedIndex(0);
     try {
       const raw = await readAsDataUrl(file);
       const scaled = await downscaleImage(raw);
@@ -162,7 +167,9 @@ export default function IdentifyPage() {
         warnings.push('Coincidencia encontrada en la BD local del dispositivo. No se usó proveedor externo.');
       }
 
-      setResult({ provider: externalUsed ? 'local+externo' : 'local-offline', candidates: candidates.slice(0, 6), warnings, usedMock: false });
+      const sorted = [...candidates].sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 8);
+      setSelectedIndex(0);
+      setResult({ provider: externalUsed ? 'local+externo' : 'local-offline', candidates: sorted, warnings, usedMock: false });
       setStatus(null);
     } catch (e: any) {
       setError(e?.message || 'No se pudo identificar la flor.');
@@ -194,9 +201,11 @@ export default function IdentifyPage() {
           const key = (c.scientificName || '').toLowerCase();
           if (!key || !seen.has(key)) { merged.push(c); if (key) seen.add(key); }
         }
+        const sorted = merged.sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 8);
         const warnings = [...(prev?.warnings || []), ...(ext.warnings || []), `Búsqueda externa manual: proveedor ${ext.provider}.`];
-        return { provider: `local+${ext.provider}`, candidates: merged.slice(0, 8), warnings, usedMock: ext.usedMock };
+        return { provider: `local+${ext.provider}`, candidates: sorted, warnings, usedMock: ext.usedMock };
       });
+      setSelectedIndex(0);
       setUsedExternal(true);
       setStatus(null);
     } catch (e: any) {
@@ -207,7 +216,7 @@ export default function IdentifyPage() {
     }
   }
 
-  const top = result?.candidates?.[0];
+  const selectedCandidate = result?.candidates?.[selectedIndex] || result?.candidates?.[0];
 
   return (
     <div className="space-y-6">
@@ -281,7 +290,9 @@ export default function IdentifyPage() {
 
           {result?.candidates?.length ? (
             <div className="space-y-3">
-              {result.candidates.map((c, i) => <CandidateCard key={`${c.scientificName}-${i}`} c={c} rank={i + 1} />)}
+              {result.candidates.map((c, i) => (
+                <CandidateCard key={`${c.scientificName}-${i}`} c={c} rank={i + 1} selected={i === selectedIndex} onSelect={() => setSelectedIndex(i)} />
+              ))}
             </div>
           ) : result && !loading ? (
             <div className="card p-6 text-sm text-forest-700 dark:text-forest-200">No se encontraron candidatos. Prueba con otra foto o usa la <Link href="/guide" className="underline">guía rápida</Link>.</div>
@@ -303,11 +314,14 @@ export default function IdentifyPage() {
             </div>
           )}
 
-          {top && (
+          {selectedCandidate && (
             <div className="card p-4">
-              <p className="text-sm font-semibold text-forest-900 dark:text-forest-50">¿Era esta flor?</p>
-              <p className="mt-1 text-sm text-forest-700 dark:text-forest-200">Guárdala en la bitácora con quién la vio, fecha y variación (color).</p>
-              <Link href={`/sightings?${top.plant?.slug ? `plant=${encodeURIComponent(top.plant.slug)}&` : ''}name=${encodeURIComponent(top.commonName || top.plant?.commonNames[0] || '')}&sciname=${encodeURIComponent(top.scientificName)}&confidence=${top.score}${photoUploadedAt ? `&uploadedAt=${encodeURIComponent(photoUploadedAt)}` : ''}`} className="btn-primary mt-3 w-full">
+              <p className="text-sm font-semibold text-forest-900 dark:text-forest-50">Flor seleccionada</p>
+              <p className="mt-1 text-sm text-forest-700 dark:text-forest-200">
+                <strong>{selectedCandidate.commonName || selectedCandidate.plant?.commonNames?.[0] || selectedCandidate.scientificName}</strong> ({selectedCandidate.scientificName}) — {formatPercent(selectedCandidate.score)}
+              </p>
+              <p className="mt-1 text-xs text-forest-600 dark:text-forest-300">Si no es la correcta, toca “✅ Esta es la correcta” en otra opción de la lista.</p>
+              <Link href={`/sightings?${selectedCandidate.plant?.slug ? `plant=${encodeURIComponent(selectedCandidate.plant.slug)}&` : ''}name=${encodeURIComponent(selectedCandidate.commonName || selectedCandidate.plant?.commonNames?.[0] || '')}&sciname=${encodeURIComponent(selectedCandidate.scientificName)}&confidence=${selectedCandidate.score}${photoUploadedAt ? `&uploadedAt=${encodeURIComponent(photoUploadedAt)}` : ''}`} className="btn-primary mt-3 w-full">
                 Guardar en bitácora
               </Link>
             </div>
