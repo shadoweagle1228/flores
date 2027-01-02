@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { useSightings } from '@/lib/hooks/useSightings';
 import { uid, formatDateISO } from '@/lib/utils';
+import { seedPlants } from '@/data/seed-plants';
 import type { Sighting } from '@/lib/types';
 
 const DEPARTAMENTOS = [
@@ -34,8 +35,20 @@ function emptyForm(prefill?: Partial<Sighting>): FormState {
     longitude: prefill?.longitude,
     notes: prefill?.notes || '',
     variation: prefill?.variation || '',
+    referenceImageUrl: prefill?.referenceImageUrl || '',
     confidence: prefill?.confidence,
   };
+}
+
+function resolveSightingImage(s: Sighting): string {
+  if (s.referenceImageUrl) return s.referenceImageUrl;
+  if (s.photoDataUrl) return s.photoDataUrl;
+  const bySlug = s.plantSlug ? seedPlants.find((p) => p.slug === s.plantSlug) : null;
+  if (bySlug?.imageUrl) return bySlug.imageUrl;
+  const sci = (s.scientificName || '').toLowerCase();
+  const bySci = seedPlants.find((p) => (p.scientificName || '').toLowerCase() === sci);
+  if (bySci?.imageUrl) return bySci.imageUrl;
+  return '';
 }
 
 function formatDateTime(iso?: string) {
@@ -63,7 +76,8 @@ function SightingsInner() {
     const sciname = searchParams.get('sciname') || '';
     const confidence = searchParams.get('confidence');
     const uploadedAt = searchParams.get('uploadedAt') || undefined;
-    if (plant || name || sciname || uploadedAt) {
+    const img = searchParams.get('img') || undefined;
+    if (plant || name || sciname || uploadedAt || img) {
       setForm((prev) => ({
         ...prev,
         plantSlug: plant || prev.plantSlug,
@@ -71,6 +85,7 @@ function SightingsInner() {
         scientificName: sciname || prev.scientificName,
         confidence: confidence ? Number(confidence) : prev.confidence,
         photoUploadedAt: uploadedAt || prev.photoUploadedAt,
+        referenceImageUrl: img || prev.referenceImageUrl,
       }));
     }
     // Ensure remembered observer name is applied on mount
@@ -134,6 +149,7 @@ function SightingsInner() {
         locality: form.locality?.trim() || '',
         notes: form.notes?.trim() || '',
         variation: form.variation?.trim() || '',
+        referenceImageUrl: form.referenceImageUrl?.trim() || resolveSightingImage({ ...form, id: '', createdAt: '', updatedAt: '' } as Sighting) || undefined,
         observedAt: form.observedAt ? new Date(form.observedAt).toISOString() : now,
         photoUploadedAt: form.photoUploadedAt || undefined,
         createdAt: now,
@@ -302,46 +318,73 @@ function SightingsInner() {
 
           {view === 'list' && (
             <div className="space-y-3">
-              {filtered.map((s) => (
+              {filtered.map((s) => {
+                const img = resolveSightingImage(s);
+                return (
                 <div key={s.id} className="card p-4">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <p className="font-bold text-forest-900 dark:text-forest-50">{s.commonName}</p>
-                      <p className="text-sm italic text-forest-700 dark:text-forest-300">{s.scientificName}</p>
+                  <div className="flex gap-4">
+                    <div className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-xl bg-forest-100 dark:bg-forest-900">
+                      {img ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={img} alt={s.commonName} className="h-full w-full object-cover" loading="lazy" onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = '/icons/icon-512.svg'; }} />
+                      ) : (
+                        <div className="flex h-full w-full items-center justify-center text-2xl">🌸</div>
+                      )}
                     </div>
-                    <button onClick={() => onDelete(s.id)} className="text-xs font-semibold text-red-700 hover:underline dark:text-red-300">Eliminar</button>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-start justify-between gap-3">
+                        <div>
+                          <p className="font-bold text-forest-900 dark:text-forest-50">{s.commonName}</p>
+                          <p className="text-sm italic text-forest-700 dark:text-forest-300">{s.scientificName}</p>
+                        </div>
+                        <button onClick={() => onDelete(s.id)} className="text-xs font-semibold text-red-700 hover:underline dark:text-red-300">Eliminar</button>
+                      </div>
+                      <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-forest-600 dark:text-forest-300">
+                        <span>👤 {s.observerName || 'Sin nombre'}</span>
+                        <span>📅 {formatDateISO(s.observedAt)}</span>
+                        <span>🕒 Reg.: {formatDateTime(s.createdAt)}</span>
+                      </div>
+                      {s.photoUploadedAt && <p className="mt-1 text-xs text-forest-600 dark:text-forest-300">📷 Foto subida: {formatDateTime(s.photoUploadedAt)}</p>}
+                      <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-forest-600 dark:text-forest-300">
+                        <span>📍 {s.municipality}, {s.department}</span>
+                        {s.locality ? <span>· {s.locality}</span> : null}
+                      </div>
+                      {s.variation && <p className="mt-2 inline-block rounded-full bg-amber-100 px-2.5 py-1 text-xs font-medium text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">Variación: {s.variation}</p>}
+                      {s.notes && <p className="mt-2 text-sm text-forest-800 dark:text-forest-100">{s.notes}</p>}
+                      {s.plantSlug && <Link href={`/species/${s.plantSlug}`} className="mt-2 inline-block text-xs font-semibold text-forest-700 hover:underline dark:text-forest-200">Ver ficha →</Link>}
+                    </div>
                   </div>
-                  <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-forest-600 dark:text-forest-300">
-                    <span>👤 {s.observerName || 'Sin nombre'}</span>
-                    <span>📅 Observada: {formatDateISO(s.observedAt)}</span>
-                    <span>🕒 Registrada: {formatDateTime(s.createdAt)}</span>
-                  </div>
-                  {s.photoUploadedAt && <p className="mt-1 text-xs text-forest-600 dark:text-forest-300">📷 Foto subida: {formatDateTime(s.photoUploadedAt)}</p>}
-                  <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-forest-600 dark:text-forest-300">
-                    <span>📍 {s.municipality}, {s.department}</span>
-                    {s.locality ? <span>· {s.locality}</span> : null}
-                    {typeof s.latitude === 'number' && typeof s.longitude === 'number' ? <span>· {s.latitude}, {s.longitude}</span> : null}
-                  </div>
-                  {s.variation && <p className="mt-2 inline-block rounded-full bg-amber-100 px-2.5 py-1 text-xs font-medium text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">Variación: {s.variation}</p>}
-                  {s.notes && <p className="mt-2 text-sm text-forest-800 dark:text-forest-100">{s.notes}</p>}
-                  {s.plantSlug && <Link href={`/species/${s.plantSlug}`} className="mt-2 inline-block text-xs font-semibold text-forest-700 hover:underline dark:text-forest-200">Ver ficha →</Link>}
                 </div>
-              ))}
+              );})}
             </div>
           )}
 
           {view === 'grouped' && (
             <div className="space-y-3">
-              {grouped.map((g) => (
+              {grouped.map((g) => {
+                const gImg = resolveSightingImage(g.items[0]);
+                return (
                 <div key={g.key} className="card p-4">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <p className="font-bold text-forest-900 dark:text-forest-50">{g.commonName}</p>
-                      <p className="text-sm italic text-forest-700 dark:text-forest-300">{g.scientificName}</p>
+                  <div className="flex gap-4">
+                    <div className="h-20 w-20 flex-shrink-0 overflow-hidden rounded-xl bg-forest-100 dark:bg-forest-900">
+                      {gImg ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={gImg} alt={g.commonName} className="h-full w-full object-cover" loading="lazy" onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = '/icons/icon-512.svg'; }} />
+                      ) : (
+                        <div className="flex h-full w-full items-center justify-center text-2xl">🌸</div>
+                      )}
                     </div>
-                    <span className="chip">{g.items.length} registro{g.items.length === 1 ? '' : 's'}</span>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-start justify-between gap-3">
+                        <div>
+                          <p className="font-bold text-forest-900 dark:text-forest-50">{g.commonName}</p>
+                          <p className="text-sm italic text-forest-700 dark:text-forest-300">{g.scientificName}</p>
+                        </div>
+                        <span className="chip">{g.items.length} registro{g.items.length === 1 ? '' : 's'}</span>
+                      </div>
+                      {g.plantSlug && <Link href={`/species/${g.plantSlug}`} className="mt-1 inline-block text-xs font-semibold text-forest-700 hover:underline dark:text-forest-200">Ver ficha →</Link>}
+                    </div>
                   </div>
-                  {g.plantSlug && <Link href={`/species/${g.plantSlug}`} className="mt-1 inline-block text-xs font-semibold text-forest-700 hover:underline dark:text-forest-200">Ver ficha →</Link>}
                   <div className="mt-3 space-y-2">
                     {g.items.map((s) => (
                       <div key={s.id} className="rounded-xl border border-forest-100 p-3 dark:border-forest-800">
@@ -364,7 +407,7 @@ function SightingsInner() {
                     ))}
                   </div>
                 </div>
-              ))}
+              );})}
             </div>
           )}
         </div>

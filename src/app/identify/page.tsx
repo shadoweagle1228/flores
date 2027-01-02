@@ -321,7 +321,7 @@ export default function IdentifyPage() {
                 <strong>{selectedCandidate.commonName || selectedCandidate.plant?.commonNames?.[0] || selectedCandidate.scientificName}</strong> ({selectedCandidate.scientificName}) — {formatPercent(selectedCandidate.score)}
               </p>
               <p className="mt-1 text-xs text-forest-600 dark:text-forest-300">Si no es la correcta, toca “✅ Esta es la correcta” en otra opción de la lista.</p>
-              <Link href={`/sightings?${selectedCandidate.plant?.slug ? `plant=${encodeURIComponent(selectedCandidate.plant.slug)}&` : ''}name=${encodeURIComponent(selectedCandidate.commonName || selectedCandidate.plant?.commonNames?.[0] || '')}&sciname=${encodeURIComponent(selectedCandidate.scientificName)}&confidence=${selectedCandidate.score}${photoUploadedAt ? `&uploadedAt=${encodeURIComponent(photoUploadedAt)}` : ''}`} className="btn-primary mt-3 w-full">
+              <Link href={`/sightings?${selectedCandidate.plant?.slug ? `plant=${encodeURIComponent(selectedCandidate.plant.slug)}&` : ''}name=${encodeURIComponent(selectedCandidate.commonName || selectedCandidate.plant?.commonNames?.[0] || '')}&sciname=${encodeURIComponent(selectedCandidate.scientificName)}&confidence=${selectedCandidate.score}${photoUploadedAt ? `&uploadedAt=${encodeURIComponent(photoUploadedAt)}` : ''}${(selectedCandidate.images?.[0]?.url || selectedCandidate.plant?.imageUrl) ? `&img=${encodeURIComponent((selectedCandidate.images?.[0]?.url || selectedCandidate.plant?.imageUrl) as string)}` : ''}`} className="btn-primary mt-3 w-full">
                 Guardar en bitácora
               </Link>
             </div>

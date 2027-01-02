@@ -98,6 +98,7 @@ export interface Sighting {
   notes?: string;
   variation?: string; // ej. "flor amarilla", "fruto verde", "hojas variegadas"
   photoDataUrl?: string;
+  referenceImageUrl?: string; // foto de referencia de la especie
   confidence?: number;
   createdAt: string; // cuando se registró en la bitácora
   updatedAt: string;
