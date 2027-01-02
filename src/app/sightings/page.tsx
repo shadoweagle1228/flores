@@ -43,26 +43,44 @@ function emptyForm(prefill?: Partial<Sighting>): FormState {
 function resolveSightingImage(s: Sighting): string {
   if (s.referenceImageUrl && s.referenceImageUrl.startsWith('http')) return s.referenceImageUrl;
   if (s.photoDataUrl) return s.photoDataUrl;
-  const bySlug = s.plantSlug ? seedPlants.find((p) => p.slug === s.plantSlug) : null;
-  if (bySlug?.imageUrl) return bySlug.imageUrl;
-  const sci = (s.scientificName || '').toLowerCase().trim();
-  if (sci) {
-    const bySci = seedPlants.find((p) => {
-      const ps = (p.scientificName || '').toLowerCase().trim();
-      return ps && (ps === sci || ps.includes(sci) || sci.includes(ps));
-    });
-    if (bySci?.imageUrl) return bySci.imageUrl;
-    const bySyn = seedPlants.find((p) => (p.regionalSynonyms || []).some((n) => {
-      const nn = n.toLowerCase().trim();
-      return nn && (sci.includes(nn) || nn.includes(sci));
-    }));
-    if (bySyn?.imageUrl) return bySyn.imageUrl;
+
+  const norm = (v?: string) => (v || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+  const sci = norm(s.scientificName);
+  const common = norm(s.commonName);
+  const slug = (s.plantSlug || '').trim();
+
+  if (slug) {
+    const bySlug = seedPlants.find((p) => p.slug === slug);
+    if (bySlug?.imageUrl) return bySlug.imageUrl;
   }
-  const common = (s.commonName || '').toLowerCase().trim();
+
+  if (sci) {
+    const exact = seedPlants.find((p) => norm(p.scientificName) === sci);
+    if (exact?.imageUrl) return exact.imageUrl;
+
+    const synExact = seedPlants.find((p) => (p.regionalSynonyms || []).some((n) => norm(n) === sci));
+    if (synExact?.imageUrl) return synExact.imageUrl;
+  }
+
   if (common) {
-    const byCommon = seedPlants.find((p) => (p.commonNames || []).some((n) => n.toLowerCase().trim() === common));
+    const byCommon = seedPlants.find((p) => (p.commonNames || []).some((n) => norm(n) === common));
     if (byCommon?.imageUrl) return byCommon.imageUrl;
   }
+
+  if (sci) {
+    const partial = seedPlants.find((p) => {
+      const ps = norm(p.scientificName);
+      return ps && sci && (ps.includes(sci) || sci.includes(ps));
+    });
+    if (partial?.imageUrl) return partial.imageUrl;
+
+    const synPartial = seedPlants.find((p) => (p.regionalSynonyms || []).some((n) => {
+      const nn = norm(n);
+      return nn && (sci.includes(nn) || nn.includes(sci));
+    }));
+    if (synPartial?.imageUrl) return synPartial.imageUrl;
+  }
+
   return '';
 }
 
