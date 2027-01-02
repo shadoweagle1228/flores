@@ -41,13 +41,28 @@ function emptyForm(prefill?: Partial<Sighting>): FormState {
 }
 
 function resolveSightingImage(s: Sighting): string {
-  if (s.referenceImageUrl) return s.referenceImageUrl;
+  if (s.referenceImageUrl && s.referenceImageUrl.startsWith('http')) return s.referenceImageUrl;
   if (s.photoDataUrl) return s.photoDataUrl;
   const bySlug = s.plantSlug ? seedPlants.find((p) => p.slug === s.plantSlug) : null;
   if (bySlug?.imageUrl) return bySlug.imageUrl;
-  const sci = (s.scientificName || '').toLowerCase();
-  const bySci = seedPlants.find((p) => (p.scientificName || '').toLowerCase() === sci);
-  if (bySci?.imageUrl) return bySci.imageUrl;
+  const sci = (s.scientificName || '').toLowerCase().trim();
+  if (sci) {
+    const bySci = seedPlants.find((p) => {
+      const ps = (p.scientificName || '').toLowerCase().trim();
+      return ps && (ps === sci || ps.includes(sci) || sci.includes(ps));
+    });
+    if (bySci?.imageUrl) return bySci.imageUrl;
+    const bySyn = seedPlants.find((p) => (p.regionalSynonyms || []).some((n) => {
+      const nn = n.toLowerCase().trim();
+      return nn && (sci.includes(nn) || nn.includes(sci));
+    }));
+    if (bySyn?.imageUrl) return bySyn.imageUrl;
+  }
+  const common = (s.commonName || '').toLowerCase().trim();
+  if (common) {
+    const byCommon = seedPlants.find((p) => (p.commonNames || []).some((n) => n.toLowerCase().trim() === common));
+    if (byCommon?.imageUrl) return byCommon.imageUrl;
+  }
   return '';
 }
 
